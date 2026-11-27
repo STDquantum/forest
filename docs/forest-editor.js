@@ -17,7 +17,7 @@
     if(!scene)return;
     try{localStorage.setItem(PREFS,JSON.stringify({chosen,chosenSkin,phase,filter,tool,randomMode,
       zoom:view.zoom,panX:view.panX,panY:view.panY,brush:$('brush-size').value,
-      grid:$('show-grid').checked,background:$('export-background').value}));}catch(error){}
+      grid:$('show-grid').checked,backgroundVersion:2,background:$('export-background').value}));}catch(error){}
   }
   function restorePreferences(){
     let prefs;try{prefs=JSON.parse(localStorage.getItem(PREFS)||'null');}catch(error){return;}
@@ -34,7 +34,7 @@
     if(Number.isFinite(prefs.panY))view.panY=prefs.panY;
     if(['1','3','5'].includes(prefs.brush))$('brush-size').value=prefs.brush;
     $('show-grid').checked=prefs.grid===true;
-    if(['transparent','black','cream'].includes(prefs.background))$('export-background').value=prefs.background;
+    if(prefs.backgroundVersion===2&&['theme','transparent','black','cream'].includes(prefs.background))$('export-background').value=prefs.background;
   }
   const uid=()=>crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2);
   const name=id=>{const meta=data?.metadata[id]||{},suffix={zh:'ZH',en:'EN',fr:'FR'}[forestLanguage];return meta['name'+suffix]||meta.nameEN||meta.nameZH||e('树 #')+id;};
@@ -88,8 +88,9 @@
     for(const tree of scene.trees)if(tree.phase==='product')tree.phase=mature(tree.id,tree.skin);
     geometry=C.geometry(scene.size);
     const panel=document.querySelector('.canvas-panel');
-    panel.style.setProperty('--scene-background',theme()?.plant?.color||'linear-gradient(180deg,#A3D9C6,#8BC7B2 55%,#74B29D)');
-    panel.dataset.theme=scene.theme;
+    const background=$('export-background').value;
+    panel.style.setProperty('--scene-background',background==='theme'?(theme()?.plant?.color||'linear-gradient(180deg,#A3D9C6,#8BC7B2 55%,#74B29D)'):({black:'#000',cream:'#f4f5ec',transparent:'transparent'}[background]));
+    panel.dataset.theme=scene.theme;panel.dataset.background=background;
     view.fit=Math.max(.01,Math.min((view.width-64)/geometry.width,(view.height-84)/geometry.height));
     $('forest-title').value=scene.title;$('scene-title').textContent=scene.title||e('我的森林');
     $('placed-count').textContent=e('{n} 棵树',{n:scene.trees.length});$('land-count').textContent=e('{n} × {n} 地皮',{n:scene.size});
@@ -215,7 +216,7 @@
   function chooseTree(id){randomMode=false;updateRandomMode();chosen=id;chosenSkin=filter==='seasonal'?'christmas':'normal';phase=mature(id,chosenSkin);setTool('place');renderLibrary();renderStages();}
   function renderLibrary(){
     const box=$('tree-library'),scroll=box.scrollTop,kw=$('tree-search').value.trim().toLowerCase();box.replaceChildren();
-    const rows=data.trees.filter(t=>(filter!=='seasonal'||t[5])&&(!kw||[t[0],t[1],t[2],data.metadata[t[0]]?.nameFR].some(v=>String(v||'').toLowerCase().includes(kw))));
+    const rows=data.trees.filter(t=>(filter!=='seasonal'||t[5])&&(!kw||([t[0],t[1],t[2],data.metadata[t[0]]?.nameFR].some(v=>String(v||'').toLowerCase().includes(kw))||(forestLanguage==='zh'&&matchesForestPinyin(data.metadata[t[0]]?.nameZH||t[1],kw)))));
     $('library-count').textContent=rows.length;
     for(const t of rows){
       const button=document.createElement('button');button.className='tree-card'+(t[0]===chosen?' active':'');button.setAttribute('aria-label',e('选择树种 {name}',{name:name(t[0])}));button.setAttribute('aria-pressed',String(t[0]===chosen));
@@ -384,7 +385,18 @@
       output.width=Math.round(geometry.width*scale);output.height=Math.round(geometry.height*scale);
       const target=output.getContext('2d');target.scale(scale,scale);target.imageSmoothingQuality='high';
       const background=$('export-background').value;
-      if(background!=='transparent'){target.fillStyle=background==='black'?'#000':'#f4f5ec';target.fillRect(0,0,geometry.width,geometry.height);}
+      if(background!=='transparent'){
+        if(background==='theme'){
+          const color=skin.plant?.color||'linear-gradient(180deg,#A3D9C6,#8BC7B2 55%,#74B29D)';
+          const stops=[...color.matchAll(/(#[0-9a-fA-F]{3,8})(?:\s+([\d.]+)%)?/g)];
+          if(stops.length>=2){
+            const gradient=target.createLinearGradient(0,0,0,geometry.height);
+            stops.forEach((stop,index)=>gradient.addColorStop(stop[2]===undefined?index/(stops.length-1):Number(stop[2])/100,stop[1]));
+            target.fillStyle=gradient;
+          }else target.fillStyle=skin.color||'#a6cd49';
+        }else target.fillStyle=background==='black'?'#000':'#f4f5ec';
+        target.fillRect(0,0,geometry.width,geometry.height);
+      }
       renderForest(target,false);
       const blob=await new Promise(resolve=>output.toBlob(resolve,'image/png'));if(!blob)throw new Error(e('图片过大，无法导出'));
       download(blob,filename()+'.png');notify(e('已导出 {w} × {h} PNG',{w:output.width,h:output.height}));
@@ -428,6 +440,7 @@
     try{if(file.size>2e6)throw new Error(e('布局文件不能超过 2 MB'));const next=C.validateScene(JSON.parse(await file.text()),themes.map(t=>t.id));commit(()=>{scene=next;selection=null;});groundKey='';fitView();renderThemes();renderLibrary();renderStages();notify(e('布局已导入，缺失的贴图会显示提示'));}catch(error){notify(e('导入失败：{reason}',{reason:e(error.message)}));}event.target.value='';
   };
   $('export-image').onclick=exportImage;
+  $('export-background').onchange=()=>{refreshScene();savePreferences();};
   document.addEventListener('keydown',event=>{
     if(['INPUT','SELECT','TEXTAREA'].includes(event.target.tagName))return;
     if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='z'){event.preventDefault();finishStroke();history(!event.shiftKey);return;}
@@ -464,7 +477,7 @@
     try{
       if(!data||!themes.length)throw new Error(e('资源索引缺失，请运行准备脚本'));
       let saved=null;try{const raw=localStorage.getItem(STORE);if(raw)saved=C.validateScene(JSON.parse(raw),themes.map(t=>t.id));}catch(error){notify(e('已保存的布局无法读取，已载入示例'));}
-      scene=saved||example();chosen=data.phases[117]?117:data.trees[0][0];phase=mature(chosen);geometry=C.geometry(scene.size);
+      scene=saved||example();chosen=data.phases[0]?0:data.trees[0][0];phase=mature(chosen);geometry=C.geometry(scene.size);
       restorePreferences();
       new ResizeObserver(resize).observe(canvas);resize();renderLibrary();renderStages();renderThemes();updateRandomMode();refreshScene();save();
       applyEditorLanguage();

@@ -24,8 +24,8 @@ html:not([lang="zh-CN"]) .field-label{flex-wrap:wrap;}
 .home-link:hover{transform:scale(1.04)}
 .canvas-panel{background:var(--scene-background,linear-gradient(180deg,#A3D9C6,#8BC7B2 55%,#74B29D))}
 .canvas-shell{background:transparent}
-.canvas-panel[data-theme="xmas"] .scene-header,.canvas-panel[data-theme="xmas"] .scene-meta,.canvas-panel[data-theme="xmas"] .canvas-footer,.canvas-panel[data-theme="xmas"] .empty-help{color:#f1f7f5}
-.canvas-panel[data-theme="xmas"] .empty-help span{color:#dbe9e5}
+:is(.canvas-panel[data-theme="xmas"][data-background="theme"],.canvas-panel[data-background="black"]) :is(.scene-header,.scene-meta,.canvas-footer,.empty-help){color:#f1f7f5}
+:is(.canvas-panel[data-theme="xmas"][data-background="theme"],.canvas-panel[data-background="black"]) .empty-help span{color:#dbe9e5}
 .topbar .project-name{display:flex;min-width:0}
 .project-title{display:flex;align-items:center;gap:9px;min-width:0;padding:0 12px;color:#52765a;background:#f3f7ee;border:1px solid #dce8d7;border-radius:14px;transition:border-color .15s,box-shadow .15s}
 .project-title:focus-within{border-color:#83a77d;box-shadow:0 0 0 3px #dcebd6}

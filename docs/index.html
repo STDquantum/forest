@@ -94,9 +94,14 @@ body[data-theme="xmas"] #snow-layer{opacity:1;}
 .sheet-tabs{display:flex;gap:8px;background:#F1F5F3;border-radius:12px;padding:4px;}
 .tab{padding:8px 18px;border-radius:9px;font-size:14px;font-weight:600;color:#5C6B62;}
 .tab.active{background:#fff;color:var(--accent);box-shadow:0 2px 6px rgba(0,0,0,.08);}
-.search{margin-bottom:10px;}
+.search{position:relative;margin-bottom:10px;}
+.search-clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#5C6B62;font-size:24px;line-height:1;cursor:pointer;}
+.search-clear:hover{background:#E8EFEB;}
+.search-clear:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.search-clear[hidden]{display:none;}
 .search input{width:100%;height:42px;border:1.5px solid #E3EBE6;border-radius:12px;padding:0 14px;font-size:16px;outline:none;background:#FAFCFB;}
 .search input:focus{border-color:var(--accent);}
+#species-sheet .search input{padding-right:50px;}
 .preview{display:flex;align-items:center;gap:14px;background:#F4F9F5;border-radius:16px;padding:10px 14px;margin-bottom:10px;min-height:92px;}
 .preview-img{width:78px;height:78px;flex:none;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:14px;overflow:hidden;}
 .preview-img img{width:100%;height:100%;object-fit:contain;}
@@ -156,7 +161,7 @@ body[data-theme="blossomingturf"]{--accent:#4E9E63;--accent-soft:rgba(78,158,99,
   #species-sheet .sheet-head{margin-bottom:14px;}
   #species-sheet .tab{font-size:17px;padding:10px 24px;}
   #species-sheet .search{margin-bottom:14px;}
-  #species-sheet .search input{height:50px;font-size:18px;padding:0 18px;}
+  #species-sheet .search input{height:50px;font-size:18px;padding:0 50px 0 18px;}
   #species-sheet .preview{gap:20px;padding:12px 18px;margin-bottom:16px;min-height:124px;}
   #species-sheet .preview-img{width:100px;height:100px;}
   #preview-name{font-size:22px;}
@@ -200,7 +205,7 @@ body[data-theme="blossomingturf"]{--accent:#4E9E63;--accent-soft:rgba(78,158,99,
   <!-- 顶栏 -->
   <header id="top-bar">
     <button id="btn-menu" class="icon-btn editor-entry" aria-label="森林编辑器" title="打开森林编辑器">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3 4 15h5v6h6v-6h5Z"/></svg><span>森林编辑器 ↖</span>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3 4 15h5v6h6v-6h5Z"/></svg><span>森林编辑器 ←</span>
     </button>
     <div id="timer-text" hidden>00:00</div>
     <div class="top-settings">
@@ -225,7 +230,7 @@ body[data-theme="blossomingturf"]{--accent:#4E9E63;--accent-soft:rgba(78,158,99,
     <div id="plant-controls" class="plant-controls">
       <button id="btn-plant" aria-label="选择树种">
         <span class="tree-mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9M12 16C5 16 3 11 3 6c6 0 9 3 9 8M12 12c0-6 4-9 9-9 0 6-3 10-9 10"/></svg></span>
-        <span class="tree-choice"><span id="tag-name">TinyTAN 1</span><span class="tree-choice-hint">更换树种</span></span>
+        <span class="tree-choice"><span id="tag-name">雪松</span><span class="tree-choice-hint">更换树种</span></span>
       </button>
       <button id="btn-start" class="primary-btn">开始种植</button>
     </div>
@@ -254,7 +259,7 @@ body[data-theme="blossomingturf"]{--accent:#4E9E63;--accent-soft:rgba(78,158,99,
       </button>
     </div>
     <div class="sheet-skin-row"><button id="sheet-tree-skin" class="skin-toggle" aria-pressed="false"><span aria-hidden="true">🎄</span><span class="skin-label">圣诞外观</span></button></div>
-    <div class="search"><input id="search-input" placeholder="搜索树种名称" aria-label="搜索树种"></div>
+    <div class="search"><input id="search-input" placeholder="搜索树种名称" aria-label="搜索树种"><button id="search-clear" class="search-clear" type="button" aria-label="清空搜索" hidden>×</button></div>
     <div class="preview">
       <div class="preview-img"><img id="preview-img" alt="预览" src="assets/trees/tree_type_88_phase_1.webp"></div>
       <div class="preview-info">
@@ -283,6 +288,7 @@ body[data-theme="blossomingturf"]{--accent:#4E9E63;--accent-soft:rgba(78,158,99,
 
 <script>if(location.protocol==='file:')document.write('<script src="forest-bootstrap.js"><\/script>');</script>
 <script src="forest-i18n.js"></script>
+<script src="pinyin-pro.js"></script><script src="forest-search.js"></script>
 <script>
 /* ===== 树数据（id, 中文名, 枚举名, 是否有帧动画）===== */
 let TREES=[[0,"雪松","Cedar",0,7,1,7],[1,"一棵开花的树","Flower Tree",0,7,1,7],[2,"树屋","Treehouse",0,7,1,7],[3,"鸟巢","Nest",0,7,1,7],[4,"柠檬树","Lemon Tree",0,7,1,7],[5,"三兄弟","Triplets",0,7,1,7],[6,"小树丛","Bush",0,4,1,4],[7,"章鱼","Octopus",0,7,1,7],[8,"樱花","Cherry Blossom",0,7,1,7],[9,"椰子树","Coconut Tree",0,7,1,7],[10,"猫咪","Kitty",0,7,1,7],[11,"一株很大的草","Flourishing Grass",0,4,1,4],[12,"中国松","Chinese Pine Tree",0,7,1,7],[13,"仙人掌球","Ball Cactus",0,4,1,4],[14,"南瓜","Pumpkin",0,4,1,4],[15,"稻草人","Scarecrow",0,7,1,7],[16,"圣诞树","Christmas Tree",0,4,0,4],[17,"中国新年竹","Chinese New Year Bamboo",0,4,0,4],[18,"蘑菇","Mushroom",0,4,1,4],[19,"仙人掌","Cactus",0,7,1,7],[20,"银杏","Ginkgo",0,7,1,7],[21,"紫藤","Wisteria",0,7,1,7],[22,"西瓜","Watermelon",0,4,1,4],[23,"竹","Bamboo",0,7,1,7],[24,"糖果树","Candy Tree",0,7,1,7],[25,"向日葵","Sunflower",0,4,1,4],[26,"玫瑰","Rose",0,4,1,4],[27,"枫树","Maple",0,7,1,7],[28,"猴面包树","Baobab",0,7,1,7],[29,"大王花","Rafflesia",0,4,1,4],[30,"香蕉","Banana",0,7,1,7],[31,"摇钱树","Money Tree",0,7,0,7],[32,"地球树","Earth Day Tree",0,4,1,4],[33,"康乃馨","Carnation",0,4,1,4],[34,"苹果树","Apple Tree",0,7,1,7],[35,"星空树","Starry Tree",0,7,1,7],[36,"咕咕钟","Cuckoo Clock",0,7,1,7],[37,"月亮树","Moon Tree",0,7,1,7],[38,"彩虹花","Rainbow Flower",0,4,1,4],[39,"幽灵草","Ghost Mushroom",0,4,1,4],[40,"蓝色橡树","Blue Oak Tree",0,7,1,7],[41,"橡树","Oak Tree",0,7,1,7],[42,"粉红色橡树","Pink Oak Tree",0,7,1,7],[43,"黄色橡树","Yellow Oak Tree",0,7,1,7],[44,"紫色橡树","Purple Oak Tree",0,7,1,7],[45,"银柳","Cat-tail Willow",0,4,0,4],[46,"小蓝花","Blue Flower",0,4,1,4],[47,"星星珊瑚","Star Coral",0,4,1,4],[48,"巧克力草莓蛋糕","Chocolate Strawberry Cake",0,4,1,4],[49,"樱桃起士蛋糕","Cherry Cheese Cake",0,4,1,4],[50,"提拉米苏","Tiramisu",0,4,1,4],[51,"抹茶红豆蛋糕","Matcha Azuki Cake",0,4,1,4],[52,"柠檬蛋糕","Lemon Cake",0,4,1,4],[53,"黑森林蛋糕","Black Forest Cake",0,4,1,4],[54,"蓝莓蛋糕","Blueberry Cake",0,4,1,4],[55,"草莓戚风蛋糕","Strawberry Chiffon Cake",0,4,1,4],[56,"蛋糕树","Cake Tree",0,7,1,7],[57,"狗狗树","Doggo Tree",0,7,1,7],[58,"熊童子","\"Bear's Paw\"",0,4,1,4],[59,"烟花树","Starburst Tree",0,7,1,7],[60,"独角兽树","Unicorn Tree",0,4,1,4],[61,"太空树","Space Tree",0,4,1,4],[62,"仙树","Celestial Tree",0,7,1,7],[63,"柳树","Weeping Willow",0,7,1,7],[64,"幸运草","Four-Leaf Clover",0,4,1,4],[65,"森林之心","Forest Spirit",0,4,1,4],[66,"六周年蛋糕树","6th Anniversary Cake Tree",0,7,1,7],[67,"水之心","Water Spirit",0,4,1,4],[68,"圣代树","Sundae Tree",0,4,1,4],[69,"情人树","Lover Tree",0,4,1,4],[70,"梨子树屋","Pear Tree House",0,7,1,7],[71,"女巫魔菇","Witch Mushroom",0,7,1,7],[72,"百合花","Lily Flower",0,4,1,4],[73,"冬日之光","Twilight Guardian",0,7,1,7],[74,"郁金香","Tulip",0,4,1,4],[75,"梅花","Plum Blossom",0,7,1,7],[76,"山茶花","Camellia",0,4,1,4],[77,"Luminie","Luminie",0,7,1,7],[78,"七周年蛋糕树","7th Anniversary Cake Tree",0,7,1,7],[79,"薰衣草","Lavender",0,7,1,7],[80,"水稻","Rice",0,4,1,4],[81,"达达石像","Statue of Tada",0,4,1,4],[82,"羽翼精灵","Golden Wings",0,7,1,7],[83,"桂花","Osmanthus",0,7,1,7],[84,"波斯菊","Cosmos",0,7,1,7],[85,"祈愿树","Wishing Tree",0,7,1,7],[86,"灯花","Lantern Flower",0,7,1,7],[87,"水仙花","Narcissus",0,7,1,7],[88,"TinyTAN - RM （铁线莲）","TinyTAN - RM (Clematis)",0,4,0,4],[89,"TinyTAN - Jin （酸模）","TinyTAN - Jin (Rumex)",0,4,0,4],[90,"TinyTAN - SUGA （落叶松）","TinyTAN - SUGA (Larch)",0,4,0,4],[91,"TinyTAN - j-hope （毛茛）","TinyTAN - j-hope (Buttercup)",0,4,0,4],[92,"TinyTAN - Jimin （绣线菊）","TinyTAN - Jimin (Spirea)",0,4,0,4],[93,"TinyTAN - V （蜡梅）","TinyTAN - V (Wintersweet)",0,4,0,4],[94,"TinyTAN - Jung Kook （卷丹）","TinyTAN - Jung Kook (Tiger Flower)",0,4,0,4],[95,"八周年蛋糕树","8th Anniversary Cake Tree",0,7,1,7],[96,"荷花","Lotus",0,7,1,7],[97,"橘子树","Tangerine Tree",0,7,1,7],[98,"黄金风铃木","Golden Trumpet Tree",0,7,1,7],[99,"九周年蛋糕树","9th Anniversary Cake Tree",0,7,1,7],[100,"蓝花楹","Jacaranda",0,7,1,7],[101,"天竺葵","Geraniums",0,7,1,7],[102,"树 #102","",0,7,1,7],[103,"十周年蛋糕树","10th Anniversary Cake Tree",0,7,0,7],[104,"蓝花楹仙子","Jacaranda fairy",0,4,0,4],[105,"天竺葵仙子","Geraniums fairy",0,4,0,4],[106,"龟背竹","Monstera",0,4,0,4],[107,"月饼树","Mooncake Tree",0,7,0,7],[108,"云月树","Cloud Moon Tree",0,4,0,4],[109,"阴森森树","Spooky Tree",0,4,0,4],[110,"白雪木","Snowflake Bush",0,7,0,7],[111,"冬夜星辰","Winter Starlight",0,7,0,7],[112,"槲寄生花环","Mistletoe Wreath",0,7,0,7],[113,"纯白海芋","White Calla Lily",0,4,0,4],[114,"祈愿花","Wishing Flower",0,4,0,4],[115,"蝴蝶兰","Moth Orchid",0,4,0,4],[116,"桔梗","Balloon Flower",0,4,0,4],[117,"白玫瑰","White Rose",0,4,0,4],[118,"鸢尾花","Iris",0,4,0,4],[119,"招财树","Money Fortune Tree",0,7,0,7],[120,"金运竹","Golden Prosperity Bowl",0,7,0,7],[121,"虞美人","Corn Poppy",0,4,0,4],[122,"茱丽叶","Juliet",0,4,0,4],[123,"仙客来","Cyclamen",0,7,0,7],[124,"风铃草","Bellflower",0,4,0,4],[125,"文心兰","Dancing Lady Orchid",0,4,0,4],[126,"昙花","Epiphyllum",0,7,0,7],[127,"杏花","Apricot Tree",0,7,0,7],[128,"金鱼草","Snapdragons",0,4,0,4],[129,"风信子","Hyacinth",0,4,0,4],[130,"大丽花","Dahlia",0,4,0,4],[131,"金盏花","Calendula",0,7,0,7],[132,"森绿球","Greensphere",0,7,0,7],[133,"十一周年蛋糕树","11th Anniversary Cake Tree",0,7,0,7],[134,"鹿角蕨","Staghorn Fern",0,4,0,4],[135,"天堂鸟","Bird of Paradise",0,4,0,4],[136,"杜鹃花","Azalea",0,7,0,7],[137,"粉玫瑰","Pink Rose",0,4,0,4],[138,"石蒜","Red Spider Lily",0,4,0,4],[139,"长寿花","Flaming Katy",0,4,0,4],[140,"卷瓣菊花","Incurved Chrysanthemum",0,4,0,4],[141,"木芙蓉","Confederate Rose",0,4,0,4],[142,"凤凰木","Royal Poinciana",0,7,0,7],[143,"彩虹桉","Rainbow Eucalyptus",0,7,0,7],[144,"捕蝇草","Venus Flytrap",0,4,0,4],[145,"蒲公英","Dandelion",0,4,0,4],[146,"巧克力棉花糖树","Choco Marshmallow Tree",0,7,0,7],[147,"柿子树","Persimmon Tree",0,7,0,7],[148,"雪滴花","Snowdrop",0,4,0,4],[149,"光圣木","Sacred Light Tree",0,7,0,7],[150,"暗夜树","Nightshade Tree",0,7,0,7],[151,"水珍珠","Aqua Pearl",0,7,0,7],[152,"焰火花","Flame Bloom",0,7,0,7],[153,"冰晶花","Ice Crystal Bloom",0,7,0,7],[154,"芦苇","Reed",0,4,0,4],[155,"马鞭草","Verbena",0,4,0,4],[156,"白桦","White Birch",0,7,0,7],[157,"杜松","Juniper",0,4,0,4],[158,"愈疮木","Guaiacum",0,7,0,7],[159,"落羽杉","Bald Cypress",0,7,0,7],[160,"大花葱","Allium",0,4,0,4],[161,"山梅花","Mock Orange",0,4,0,4],[162,"木棉","Red Silk Cotton",0,7,0,7],[163,"守星木","Planet Guardian",0,7,0,7],[164,"柑橘马卡龙","Citrus Macaron",0,4,0,4],[165,"青提马卡龙","Muscat Macaron",0,4,0,4],[166,"咖啡马卡龙","Coffee Macaron",0,4,0,4],[167,"蓝莓马卡龙","Blueberry Macaron",0,4,0,4],[168,"草莓马卡龙","Strawberry Macaron",0,4,0,4],[169,"十二周年蛋糕树","12th Anniversary Cake Tree",0,7,0,7],[170,"抹茶纸杯蛋糕","Matcha Cupcake",0,4,0,4],[171,"可可碎纸杯蛋糕","Choco Chip Cupcake",0,4,0,4],[172,"蓝莓纸杯蛋糕","Blueberry Cupcake",0,4,0,4],[173,"柠檬纸杯蛋糕","Lemon Cupcake",0,4,0,4],[174,"草莓纸杯蛋糕","Strawberry Cupcake",0,4,0,4],[175,"银叶菊","Dusty Miller",0,4,0,4],[176,"辣椒","Chili Pepper",0,4,0,4],[177,"鸡蛋花","Plumeria",0,7,0,7],[178,"凤梨树屋","Pineapple Tree House",0,7,0,7],[179,"西瓜树屋","Watermelon Tree House",0,7,0,7],[180,"绿萝","Golden Pothos",0,4,0,4],[181,"斑点秋海棠","Polka Dot Begonia",0,4,0,4],[182,"木槿","Rose of Sharon",0,7,0,7]];
@@ -321,7 +327,7 @@ const FAVORITES_KEY='forest-favorite-trees-v1';
 function readFavorites(){
   try{const ids=JSON.parse(localStorage.getItem(FAVORITES_KEY)||'[]');return new Set(Array.isArray(ids)?ids.filter(id=>Number.isInteger(id)&&id>=0):[]);}catch(error){return new Set();}
 }
-const ST={tree:88,selTree:88,state:'plant',phase:1,theme:'default',christmas:false,dur:25,speed:120,tab:'all',fav:readFavorites()};
+const ST={tree:0,selTree:0,state:'plant',phase:1,theme:'default',christmas:false,dur:25,speed:120,tab:'all',fav:readFavorites()};
 
 /* ===== DOM ===== */
 const $=id=>document.getElementById(id);
@@ -497,7 +503,8 @@ function spawnSnow(){
 
 /* ===== 树选择面板 ===== */
 function openSheet(){mask.classList.add('show');sheet.classList.add('open');}
-function closeSheet(){mask.classList.remove('show');sheet.classList.remove('open');}
+function clearSearch(){const input=$('search-input');input.value='';$('search-clear').hidden=true;renderGrid();}
+function closeSheet(){mask.classList.remove('show');sheet.classList.remove('open');clearSearch();}
 function openThemeSheet(){mask.classList.add('show');themeSheet.classList.add('open');}
 function closeThemeSheet(){mask.classList.remove('show');themeSheet.classList.remove('open');}
 function renderGrid(){
@@ -507,7 +514,7 @@ function renderGrid(){
     const id=t[0],zh=treeText(id),en=t[2],anim=t[3];
     if(ST.tab==='fav'&&!ST.fav.has(id))return;
     const meta=TREE_METADATA[id]||{};
-    if(kw&&![zh,en,t[1],meta.nameFR,String(id)].some(name=>String(name||'').toLocaleLowerCase().includes(kw)))return;
+    if(kw&&![zh,en,t[1],meta.nameFR,String(id)].some(name=>String(name||'').toLocaleLowerCase().includes(kw))&&!(forestLanguage==='zh'&&matchesForestPinyin(meta.nameZH||t[1],kw)))return;
     const cell=document.createElement('button');
     cell.className='tree-cell'+(id===ST.selTree?' sel':'');
     cell.dataset.treeId=id;cell.setAttribute('aria-pressed',String(id===ST.selTree));
@@ -585,7 +592,8 @@ document.querySelectorAll('.sheet-tabs .tab').forEach(tab=>{
     renderGrid();
   };
 });
-$('search-input').addEventListener('input',renderGrid);
+$('search-input').addEventListener('input',()=>{ $('search-clear').hidden=!$('search-input').value;renderGrid(); });
+$('search-clear').onclick=()=>{clearSearch();$('search-input').focus();};
 $('btn-confirm').onclick=plantSelected;
 $('btn-start').onclick=startPlanting;
 $('growing-info').addEventListener('click',()=>{
@@ -598,7 +606,7 @@ $('growing-info').addEventListener('click',()=>{
 const MAIN_STATE_KEY='forest-main-state-v1';
 function saveMainState(){
   try{localStorage.setItem(MAIN_STATE_KEY,JSON.stringify({tree:ST.tree,selTree:ST.selTree,theme:ST.theme,christmas:ST.christmas,
-    tab:ST.tab,dur:ST.dur,speed:ST.speed,state:ST.state,phase:ST.phase,growStart,search:$('search-input').value}));}catch(error){}
+    tab:ST.tab,dur:ST.dur,speed:ST.speed,state:ST.state,phase:ST.phase,growStart}));}catch(error){}
 }
 function restoreMainState(){
   let saved;try{saved=JSON.parse(localStorage.getItem(MAIN_STATE_KEY)||'null');}catch(error){return;}
@@ -610,7 +618,6 @@ function restoreMainState(){
   if(['all','anim','fav'].includes(saved.tab))ST.tab=saved.tab;
   if(Number.isFinite(saved.dur)&&saved.dur>=1&&saved.dur<=180)ST.dur=saved.dur;
   if([1,120].includes(saved.speed))ST.speed=saved.speed;
-  if(typeof saved.search==='string')$('search-input').value=saved.search.slice(0,200);
   document.querySelectorAll('.sheet-tabs .tab').forEach(button=>button.classList.toggle('active',button.dataset.tab===ST.tab));
 }
 /* 等主题 JSON 就绪后再初始化界面。 */
