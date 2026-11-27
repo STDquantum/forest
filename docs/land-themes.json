@@ -186,5 +186,22 @@
       "ground": null,
       "color": "linear-gradient(180deg,#E9C98E,#DDB16F)"
     }
+  },
+  {
+    "id": "ground11",
+    "color": "#a6cd49",
+    "name": "银装庆典",
+    "description": "",
+    "tile": "assets/ground/ground11-tile.webp",
+    "left": "assets/ground/ground11-left.webp",
+    "right": "assets/ground/ground11-right.webp",
+    "decoration": "assets/ground/ground11-deco.webp",
+    "plant": {
+      "name": "银装庆典",
+      "sub": "",
+      "ball": "assets/ball/ground11_plant_ball.webp",
+      "ground": null,
+      "color": "linear-gradient(180deg,#A3D9C6,#74B29D)"
+    }
   }
 ]
