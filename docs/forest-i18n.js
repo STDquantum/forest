@@ -11,7 +11,12 @@ function tr(key,values={}){return (FOREST_MESSAGES[forestLanguage][key]||FOREST_
 function treeText(id,field='name'){
   const meta=TREE_METADATA[id]||{},row=TREES.find(t=>t[0]===id);
   const suffix={zh:'ZH',en:'EN',fr:'FR'}[forestLanguage];
-  return meta[field+suffix]||meta[field+'EN']||meta[field+'ZH']||(field==='name'?(row?.[2]||row?.[1]||`${tr('tree')} #${id}`):'');
+  const localized=meta[field+suffix]||meta[field+'EN']||meta[field+'ZH'];
+  if(localized||field!=='name')return localized||'';
+  // Older catalogs may already contain a generated Chinese placeholder.
+  const legacyName=row?.[2]||row?.[1];
+  if(legacyName&&legacyName!==`树 #${id}`)return legacyName;
+  return `${tr('tree')} ${forestLanguage==='fr'?'nº ':'#'}${id}`;
 }
 function localizedThemeText(theme){
   const texts=theme.texts||theme.plant?.texts||{};
