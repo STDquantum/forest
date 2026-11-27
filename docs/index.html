@@ -76,9 +76,12 @@ img{-webkit-user-drag:none;}
 
 /* ===== 雪层（SnowfallView 复刻）===== */
 #snow-layer{position:fixed;inset:0;z-index:6;pointer-events:none;overflow:hidden;opacity:0;transition:opacity 1.2s;}
-body[data-theme="xmas"] #snow-layer{opacity:1;}
-.flake{position:absolute;top:-40px;border-radius:50%;background:#fff;opacity:.55;animation:fall linear infinite;}
+body[data-snow="true"] #snow-layer{opacity:1;}
+.flake{position:absolute;top:-40px;border-radius:50%;background:#fff;opacity:.55;filter:var(--flake-blur,none);animation:fall linear infinite paused;}
+body[data-snow="true"] .flake{animation-play-state:running;}
+body[data-theme="ground11"] .flake{filter:none;animation-name:fall-straight;}
 @keyframes fall{to{transform:translateY(108vh) rotate(360deg);}}
+@keyframes fall-straight{to{transform:translateY(108vh);}}
 
 /* ===== 全屏特效层（fullscreen_lottie 简化）===== */
 #fx-layer{position:fixed;inset:0;z-index:7;pointer-events:none;opacity:0;transition:opacity .6s;background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.5),rgba(255,255,255,0) 55%);}
@@ -452,6 +455,9 @@ function updateSkinButtons(){
 function applyTheme(){
   updateSkinButtons();
   document.body.dataset.theme=ST.theme;
+  const hasSnow=THEMES[ST.theme].snow===true;
+  document.body.dataset.snow=String(hasSnow);
+  if(hasSnow)spawnSnow(ST.theme==='ground11'?60:40);
   $('bg-gradient').style.background=THEMES[ST.theme].color;
   loadImg($('ball-bg-img'),[THEMES[ST.theme].ball]);
   // 球图自带透明留白的主题，放大填充（ground09/10 实测可见球径占画布 80%）
@@ -488,15 +494,15 @@ function renderThemeGrid(){
   });
 }
 
-/* ===== 雪花（SnowfallView 复刻：40 片、10-30px、alpha 128-255、淡入淡出）===== */
-function spawnSnow(){
+/* ===== 雪花（SnowfallView 复刻：10-30px、alpha 128-255、淡入淡出）===== */
+function spawnSnow(count){
   const layer=$('snow-layer');
-  if(layer.childElementCount)return;
-  for(let i=0;i<40;i++){
+  while(layer.childElementCount>count)layer.lastElementChild.remove();
+  for(let i=layer.childElementCount;i<count;i++){
     const f=document.createElement('i');
     f.className='flake';
     const size=10+Math.random()*20;
-    f.style.cssText='left:'+(Math.random()*100).toFixed(1)+'%;width:'+size.toFixed(0)+'px;height:'+size.toFixed(0)+'px;opacity:'+(0.5+Math.random()*0.5).toFixed(2)+';animation-duration:'+(9+Math.random()*14).toFixed(1)+'s;animation-delay:-'+(Math.random()*22).toFixed(1)+'s;filter:blur('+(Math.random()>.7?1.2:0).toFixed(1)+'px);';
+    f.style.cssText='left:'+(Math.random()*100).toFixed(1)+'%;width:'+size.toFixed(0)+'px;height:'+size.toFixed(0)+'px;opacity:'+(0.5+Math.random()*0.5).toFixed(2)+';animation-duration:'+(9+Math.random()*14).toFixed(1)+'s;animation-delay:-'+(Math.random()*22).toFixed(1)+'s;--flake-blur:'+(Math.random()>.7?'blur(1.2px)':'none')+';';
     layer.appendChild(f);
   }
 }
@@ -638,7 +644,6 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncLangua
 window.addEventListener('pagehide',saveMainState);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)saveMainState();});
 for(const event of ['click','change','input'])document.addEventListener(event,()=>{setTimeout(saveMainState,0);});
-spawnSnow();
 timerText.textContent=fmt(ST.dur*60);
 renderThemeGrid();
 applyTheme();

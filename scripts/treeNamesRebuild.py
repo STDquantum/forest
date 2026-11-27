@@ -244,7 +244,7 @@ def _sync_landscapes(decoded_dir, project_dir):
             stem = f'ground{number:02d}_plant_ball'
             plant.update(ball=f'assets/ball/{stem}.webp', ground=None)
         plant.setdefault('color', 'linear-gradient(180deg,#d3f6c3,#f5efa6)' if number == 8 else 'linear-gradient(180deg,#A3D9C6,#74B29D)')
-        if number == 1:
+        if number in (1, 11):
             plant['snow'] = True
     themes_path.write_text(json.dumps(themes, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 

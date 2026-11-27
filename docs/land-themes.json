@@ -355,7 +355,8 @@
       "sub": "",
       "ball": "assets/ball/ground11_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#F1F8EE 0%,#C5DFE0 50%,#89B4C2 100%)",
+      "color": "linear-gradient(180deg,#2D5D50 0%,#244D42 100%)",
+      "snow": true,
       "texts": {
         "zh": {
           "name": "银装庆典",
