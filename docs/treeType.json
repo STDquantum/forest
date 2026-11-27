@@ -2817,5 +2817,80 @@
             "growth": [1, 2, 3, 4, 5, 6, 7],
             "forest": [4, 5, 6, 7]
         }
+    },
+    "183": {
+        "nameXML": "tree_type_183",
+        "nameZH": "巧克力浓情",
+        "descriptionZH": "枝头淋满巧克力，陪你专注的时光也甜甜的。",
+        "nameEN": "Chocolate Crush",
+        "descriptionEN": "Chocolate coats my branches, adding a little sweetness to our focused time together.",
+        "nameFR": "Tendresse chocolatée",
+        "descriptionFR": "Le chocolat nappe mes branches et ajoute un peu de douceur à nos moments de concentration.",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
+    },
+    "184": {
+        "nameXML": "tree_type_184",
+        "nameZH": "木玩工坊",
+        "descriptionZH": "专心刻好每一道木纹，小木马就能走进森林了！",
+        "nameEN": "Wooden Toyland",
+        "descriptionEN": "One carefully carved detail at a time, a little wooden horse joins the forest!",
+        "nameFR": "Jouets en bois",
+        "descriptionFR": "Un détail sculpté avec soin après l’autre, et un petit cheval de bois rejoint la forêt !",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
+    },
+    "185": {
+        "nameXML": "tree_type_185",
+        "nameZH": "姜饼乐园",
+        "descriptionZH": "一块块压出姜饼，专心做出自己的甜蜜乐园。",
+        "nameEN": "Gingerbread Land",
+        "descriptionEN": "Shape each gingerbread cookie with care, and create your own sweet little world.",
+        "nameFR": "Pays de pain d’épices",
+        "descriptionFR": "Façonne chaque biscuit en pain d’épices avec soin pour créer ton petit monde gourmand.",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
+    },
+    "186": {
+        "nameXML": "tree_type_186",
+        "nameZH": "暖冬香料",
+        "descriptionZH": "橙片和肉桂暖了森林，让心静下来，好好专注。",
+        "nameEN": "Winter Spice",
+        "descriptionEN": "Orange and cinnamon warm the forest. Settle in for a quiet moment of focus.",
+        "nameFR": "Épices d’hiver",
+        "descriptionFR": "L’orange et la cannelle réchauffent la forêt. Installe-toi pour un doux moment de concentration.",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
+    },
+    "187": {
+        "nameXML": "tree_type_187",
+        "nameZH": "冰雪星愿",
+        "descriptionZH": "枝头星光陪你专注，让愿望在森林里慢慢长大。",
+        "nameEN": "Frosted Wish",
+        "descriptionEN": "A star above snowy branches keeps you company as you focus and grow your wishes.",
+        "nameFR": "Vœu givré",
+        "descriptionFR": "Une étoile au-dessus des branches enneigées t’accompagne pendant que tu te concentres et fais grandir tes souhaits.",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
     }
 }
