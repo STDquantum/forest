@@ -477,7 +477,7 @@ function renderThemeGrid(){
     const img=document.createElement('img');img.alt=themeName;loadImg(img,[T.ground||T.ball]);
     sw.appendChild(img);
     const info=document.createElement('div');info.className='tinfo';
-    const n=document.createElement('div');n.className='tn';n.textContent=themeName+(T.snow?' · '+tr('snow'):'');
+    const n=document.createElement('div');n.className='tn';n.textContent=themeName;
     const d=document.createElement('div');d.className='td';d.textContent=themeDescription;
     info.appendChild(n);info.appendChild(d);
     const ck=document.createElement('div');ck.className='tcheck';

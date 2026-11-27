@@ -39,8 +39,8 @@
   const uid=()=>crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2);
   const name=id=>{const meta=data?.metadata[id]||{},suffix={zh:'ZH',en:'EN',fr:'FR'}[forestLanguage];return meta['name'+suffix]||meta.nameEN||meta.nameZH||e('树 #')+id;};
   const phaseName=p=>p==='dead'?e('枯萎'):e('阶段 {n}',{n:p});
-  const landName=skin=>FOREST_THEME_MESSAGES[forestLanguage]?.[skin.id]?.[0]||skin.name;
-  const landDescription=skin=>FOREST_THEME_MESSAGES[forestLanguage]?.[skin.id]?.[1]||skin.description;
+  const landName=skin=>localizedThemeText(skin)[0];
+  const landDescription=skin=>localizedThemeText(skin)[1];
   let saveMessage='已自动保存';
   function notify(text){$('toast').textContent=e(text);$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),3000);}
   function image(url){

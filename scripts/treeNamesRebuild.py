@@ -138,12 +138,33 @@ def _image_size(path):
         return None
 
 
+def _sync_theme_text(theme, number, language_roots):
+    """Keep APK theme names and descriptions for every supported language."""
+    texts = {}
+    for language, root in language_roots.items():
+        if root is None:
+            continue
+        name = _resource_text(root, f'landskin_{number}_title')
+        if name:
+            texts[language.lower()] = {
+                'name': name,
+                'sub': _resource_text(root, f'landskin_{number}_description'),
+            }
+    chinese = texts.get('zh', {})
+    theme['name'] = chinese.get('name', theme.get('name', f'土地主题 {number}'))
+    theme['description'] = chinese.get('sub', theme.get('description', ''))
+    theme.setdefault('plant', {}).update(name=theme['name'], sub=theme['description'], texts=texts)
+
+
 def _sync_landscapes(decoded_dir, project_dir):
     """Refresh usable landscape skins, skipping text-only future releases."""
     web = project_dir / 'docs'
     themes_path = web / 'land-themes.json'
     themes = json.loads(themes_path.read_text(encoding='utf-8-sig'))
-    strings = ET.parse(decoded_dir / 'res' / 'values-zh-rCN' / 'strings.xml').getroot()
+    language_roots = {}
+    for language, directory in LANGUAGES.items():
+        path = decoded_dir / 'res' / directory / 'strings.xml'
+        language_roots[language] = ET.parse(path).getroot() if path.is_file() else None
     resources = {}
     density = {'mdpi': 1, 'hdpi': 2, 'xhdpi': 3, 'xxhdpi': 4, 'xxxhdpi': 5}
     for directory in sorted((decoded_dir / 'res').glob('drawable*')):
@@ -203,8 +224,7 @@ def _sync_landscapes(decoded_dir, project_dir):
         if new_theme:
             theme = {'id': theme_id, 'color': '#f4d64d' if number == 8 else '#a6cd49'}
             themes.append(theme)
-        theme['name'] = _resource_text(strings, f'landskin_{number}_title') or theme.get('name', f'土地主题 {number}')
-        theme['description'] = _resource_text(strings, f'landskin_{number}_description') or theme.get('description', '')
+        _sync_theme_text(theme, number, language_roots)
         for part, stem in zip(('tile', 'left', 'right'), stems):
             theme[part] = copy(stem, 'ground', f'{theme_id}-{part}')
         # 地面装饰：与 treeShadow 同一套地块装饰体系，但只有部分地块有美术

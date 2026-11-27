@@ -13,7 +13,21 @@
       "sub": "回到熟悉的绿色草地，让森林保留最纯粹的模样。",
       "ball": "assets/ball/ground00_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#A3D9C6,#8BC7B2 55%,#74B29D)"
+      "color": "linear-gradient(180deg,#A3D9C6,#8BC7B2 55%,#74B29D)",
+      "texts": {
+        "zh": {
+          "name": "经典草地",
+          "sub": "回到熟悉的绿色草地，让森林保留最纯粹的模样。"
+        },
+        "en": {
+          "name": "Classic Grassland",
+          "sub": "Return to familiar green grass and let your forest shine in its purest form."
+        },
+        "fr": {
+          "name": "Prairie Classique",
+          "sub": "Retrouvez l’herbe verte familière et laissez la Forêt révéler sa forme la plus pure."
+        }
+      }
     }
   },
   {
@@ -31,7 +45,21 @@
       "ball": "assets/ball/ground01_plant_ball.webp",
       "ground": null,
       "color": "linear-gradient(180deg,#3C4F77,#2B3A5C 48%,#1E2A44)",
-      "snow": true
+      "snow": true,
+      "texts": {
+        "zh": {
+          "name": "霜白雪原",
+          "sub": "白雪覆盖大地，把森林带进宁静冬日。"
+        },
+        "en": {
+          "name": "Frostwhite Snowfield",
+          "sub": "A blanket of snow transforms your forest into a peaceful winter retreat."
+        },
+        "fr": {
+          "name": "Champ de neige givrée",
+          "sub": "Un manteau de neige transforme la Forêt en paisible refuge hivernal."
+        }
+      }
     }
   },
   {
@@ -48,7 +76,21 @@
       "sub": "让梦幻紫色走进森林，打造充满陪伴感的专属天地。",
       "ball": "assets/ball/ground02_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#F5F0FC,#C5A9E8)"
+      "color": "linear-gradient(180deg,#D7CAE6,#C5A9E8)",
+      "texts": {
+        "zh": {
+          "name": "TinyTAN 主题",
+          "sub": "让梦幻紫色走进森林，打造充满陪伴感的专属天地。"
+        },
+        "en": {
+          "name": "TinyTAN Theme",
+          "sub": "Fill your forest with dreamy purple hues and create a comforting world of your own."
+        },
+        "fr": {
+          "name": "Thème TinyTAN",
+          "sub": "Baignez la Forêt de teintes violettes féeriques et créez votre propre cocon réconfortant."
+        }
+      }
     }
   },
   {
@@ -65,7 +107,21 @@
       "sub": "沉浸在粉色包围的森林里，让思绪随花瓣慢慢安定。",
       "ball": "assets/ball/ground03_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#FBDEE6,#F5C6D4 55%,#EBB2C4)"
+      "color": "linear-gradient(180deg,#FBDEE6,#F5C6D4 55%,#EBB2C4)",
+      "texts": {
+        "zh": {
+          "name": "落樱缤纷",
+          "sub": "沉浸在粉色包围的森林里，让思绪随花瓣慢慢安定。"
+        },
+        "en": {
+          "name": "Pinky Puffs",
+          "sub": "Immerse yourself in a forest wrapped in pink, and let your thoughts settle with the falling petals."
+        },
+        "fr": {
+          "name": "Coton Bonbon",
+          "sub": "Plongez dans une Forêt drapée de rose et laissez vos pensées s’apaiser au rythme des pétales."
+        }
+      }
     }
   },
   {
@@ -82,7 +138,21 @@
       "sub": "让植物在粼粼水光之间生长，让森林染上一抹沁凉蓝意。",
       "ball": "assets/ball/ground04_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#BDE7F2,#8FD3E8 52%,#6BBEDD)"
+      "color": "linear-gradient(180deg,#BDE7F2,#8FD3E8 52%,#6BBEDD)",
+      "texts": {
+        "zh": {
+          "name": "苏打涟漪",
+          "sub": "让植物在粼粼水光之间生长，让森林染上一抹沁凉蓝意。"
+        },
+        "en": {
+          "name": "Soda Ripple",
+          "sub": "Let your plants grow among shimmering waters, washing your forest in a refreshing shade of blue."
+        },
+        "fr": {
+          "name": "Ondulation Soda",
+          "sub": "Laissez vos plantes pousser au milieu des eaux scintillantes et baignez la Forêt d’un bleu rafraîchissant."
+        }
+      }
     }
   },
   {
@@ -99,7 +169,21 @@
       "sub": "柔软蓬松的土地迎接每一株新芽，让森林变得轻盈又温柔。",
       "ball": "assets/ball/ground05_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#F0EDD6,#E2E3B8 52%,#CBD9A2)"
+      "color": "linear-gradient(180deg,#F0EDD6,#E2E3B8 52%,#CBD9A2)",
+      "texts": {
+        "zh": {
+          "name": "棉绵水洼",
+          "sub": "柔软蓬松的土地迎接每一株新芽，让森林变得轻盈又温柔。"
+        },
+        "en": {
+          "name": "Cotton Puddles",
+          "sub": "Soft, fluffy ground welcomes every new sprout, giving your forest a light and gentle touch."
+        },
+        "fr": {
+          "name": "Nuage de Coton",
+          "sub": "Ce sol doux et moelleux accueille chaque nouvelle pousse et apporte à la Forêt une touche légère et délicate."
+        }
+      }
     }
   },
   {
@@ -116,7 +200,21 @@
       "sub": "踏进明亮绿意，为森林添上一点阳光活力！",
       "ball": "assets/ball/ground06_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#F7F3CE,#EBEFB0 52%,#DDE391)"
+      "color": "linear-gradient(180deg,#F7F3CE,#EBEFB0 52%,#DDE391)",
+      "texts": {
+        "zh": {
+          "name": "青柠草毯",
+          "sub": "踏进明亮绿意，为森林添上一点阳光活力！"
+        },
+        "en": {
+          "name": "Lime Carpet",
+          "sub": "Step into vibrant greenery and brighten your forest with a splash of sunshine!"
+        },
+        "fr": {
+          "name": "Prairie Citronnée",
+          "sub": "Entrez dans une verdure éclatante et illuminez la Forêt d’un rayon de soleil !"
+        }
+      }
     }
   },
   {
@@ -133,7 +231,21 @@
       "sub": "在花草环绕的天地中，让专注盛放成缤纷森林。",
       "ball": "assets/ball/ground07_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#D9F2DC,#BCE7C6 52%,#9AD8AC)"
+      "color": "linear-gradient(180deg,#D9F2DC,#BCE7C6 52%,#9AD8AC)",
+      "texts": {
+        "zh": {
+          "name": "繁花草茵",
+          "sub": "在花草环绕的天地中，让专注盛放成缤纷森林。"
+        },
+        "en": {
+          "name": "Blossoming Turf",
+          "sub": "Surrounded by flowers and greenery, let your focus blossom into a vibrant forest."
+        },
+        "fr": {
+          "name": "Gazon fleuri",
+          "sub": "Entouré de fleurs et de verdure, laissez votre concentration s’épanouir en une Forêt vibrante."
+        }
+      }
     }
   },
   {
@@ -150,7 +262,21 @@
       "sub": "明亮金黄色铺满土地，把森林变成甜美又俏皮的热带秘境！",
       "ball": "assets/ball/ground08_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#FBEA9B,#F2E16E)"
+      "color": "linear-gradient(180deg,#FBEA9B,#F2E16E)",
+      "texts": {
+        "zh": {
+          "name": "凤梨蜜境",
+          "sub": "明亮金黄色铺满土地，把森林变成甜美又俏皮的热带秘境！"
+        },
+        "en": {
+          "name": "Pineapple Gummies",
+          "sub": "Cover the ground in bright golden hues and turn your forest into a sweet, playful tropical hideaway!"
+        },
+        "fr": {
+          "name": "Ananas Gélifié",
+          "sub": "Recouvrez le sol de teintes dorées et transformez la Forêt en une cachette tropicale douce et ludique !"
+        }
+      }
     }
   },
   {
@@ -167,7 +293,21 @@
       "sub": "踩着糖果缤纷的金橙地面，与森林里的小骨头展开一场森林奇遇。",
       "ball": "assets/ball/ground09_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#51436F 0%,#95647A 52%,#F2A16B 100%)"
+      "color": "linear-gradient(180deg,#51436F 0%,#95647A 52%,#F2A16B 100%)",
+      "texts": {
+        "zh": {
+          "name": "南瓜彩糖",
+          "sub": "踩着糖果缤纷的金橙地面，与森林里的小骨头展开一场森林奇遇。"
+        },
+        "en": {
+          "name": "Pumpkin Candy",
+          "sub": "Step onto candy-dotted golden-orange ground and set off on a whimsical forest adventure with the little bones."
+        },
+        "fr": {
+          "name": "Bonbons de citrouille",
+          "sub": "Foulez un sol orangé aux reflets dorés parsemé de bonbons et partez pour une aventure féerique dans la forêt en compagnie de petits os."
+        }
+      }
     }
   },
   {
@@ -184,7 +324,21 @@
       "sub": "让秋叶点缀柔软林地，为森林铺上一床暖意。",
       "ball": "assets/ball/ground10_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#E9C98E,#DDB16F)"
+      "color": "linear-gradient(180deg,#FFDC9D,#F8C271)",
+      "texts": {
+        "zh": {
+          "name": "秋叶林垫",
+          "sub": "让秋叶点缀柔软林地，为森林铺上一床暖意。"
+        },
+        "en": {
+          "name": "Autumn Underlay",
+          "sub": "Soft ground dotted with autumn leaves wraps your forest in cozy warmth."
+        },
+        "fr": {
+          "name": "Coussin d’automne",
+          "sub": "Un sol moelleux parsemé de feuilles d’automne enveloppe votre forêt d’une douce chaleur."
+        }
+      }
     }
   },
   {
@@ -201,7 +355,21 @@
       "sub": "",
       "ball": "assets/ball/ground11_plant_ball.webp",
       "ground": null,
-      "color": "linear-gradient(180deg,#A3D9C6,#74B29D)"
+      "color": "linear-gradient(180deg,#F1F8EE 0%,#C5DFE0 50%,#89B4C2 100%)",
+      "texts": {
+        "zh": {
+          "name": "银装庆典",
+          "sub": ""
+        },
+        "en": {
+          "name": "Silvery Gala",
+          "sub": ""
+        },
+        "fr": {
+          "name": "Gala argenté",
+          "sub": ""
+        }
+      }
     }
   }
 ]
