@@ -42,7 +42,7 @@ def catalog():
         growth = sorted(phases[tid])
         xmas = [int(key.split('_')[1]) for key in paths if key.startswith(tid + '_') and key.endswith('_christmas')]
         rows.append([int(tid), tree.get('nameZH') or tree.get('nameEN') or f'树 #{tid}', tree.get('nameEN', ''),
-                     0, max(growth), int(bool(xmas)), max(xmas or growth)])
+                     max(growth), int(bool(xmas)), max(xmas or growth)])
     result = dict(trees=rows, metadata=metadata, phases={key: sorted(value) for key, value in phases.items()},
                   imagePaths=paths)
     result['revision'] = hashlib.sha256(json.dumps(result, sort_keys=True, ensure_ascii=False).encode()).hexdigest()

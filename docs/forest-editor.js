@@ -216,7 +216,7 @@
   function chooseTree(id){randomMode=false;updateRandomMode();chosen=id;chosenSkin=filter==='seasonal'?'christmas':'normal';phase=mature(id,chosenSkin);setTool('place');renderLibrary();renderStages();}
   function renderLibrary(){
     const box=$('tree-library'),scroll=box.scrollTop,kw=$('tree-search').value.trim().toLowerCase();box.replaceChildren();
-    const rows=data.trees.filter(t=>(filter!=='seasonal'||t[5])&&(!kw||([t[0],t[1],t[2],data.metadata[t[0]]?.nameFR].some(v=>String(v||'').toLowerCase().includes(kw))||(forestLanguage==='zh'&&matchesForestPinyin(data.metadata[t[0]]?.nameZH||t[1],kw)))));
+    const rows=data.trees.filter(t=>(filter!=='seasonal'||t.at(-2))&&(!kw||([t[0],t[1],t[2],data.metadata[t[0]]?.nameFR].some(v=>String(v||'').toLowerCase().includes(kw))||(forestLanguage==='zh'&&matchesForestPinyin(data.metadata[t[0]]?.nameZH||t[1],kw)))));
     $('library-count').textContent=rows.length;
     for(const t of rows){
       const button=document.createElement('button');button.className='tree-card'+(t[0]===chosen?' active':'');button.setAttribute('aria-label',e('选择树种 {name}',{name:name(t[0])}));button.setAttribute('aria-pressed',String(t[0]===chosen));
@@ -415,7 +415,7 @@
     }catch(error){$('data-status').textContent=e('○ 保留当前资源 · 稍后自动重试');}finally{syncBusy=false;}
   }
   document.querySelectorAll('[data-tool]').forEach(button=>button.onclick=()=>setTool(button.dataset.tool));
-  document.querySelectorAll('[data-filter]').forEach(button=>button.onclick=()=>{filter=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-selected',String(b===button));});if(filter==='seasonal'){chosenSkin='christmas';if(!stages(chosen,'christmas').length)chosen=data.trees.find(t=>t[5])[0];}else chosenSkin='normal';phase=mature(chosen,chosenSkin);renderLibrary();renderStages();});
+  document.querySelectorAll('[data-filter]').forEach(button=>button.onclick=()=>{filter=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-selected',String(b===button));});if(filter==='seasonal'){chosenSkin='christmas';if(!stages(chosen,'christmas').length)chosen=data.trees.find(t=>t.at(-2))[0];}else chosenSkin='normal';phase=mature(chosen,chosenSkin);renderLibrary();renderStages();});
   $('apply-decoration-count').onclick=()=>{const count=Number($('decoration-count').value);if($('decoration-count').value.trim()===''||!Number.isInteger(count)||count<0||count>1024){notify(e('装饰数量应为 0–1024 的整数'));return;}commit(()=>{const existing=scene.decorations||C.decorationCells(scene);scene.decorationCount=count;scene.decorations=C.decorationCells(scene,scene.size*31+scene.trees.length*7,existing);});decorationSelection=null;scheduleDraw();};
   $('shuffle-decoration').onclick=()=>{if(!decoration(theme()))return;commit(()=>{const key=cells=>cells.map(p=>p.row+','+p.col).sort().join(';'),old=key(scene.decorations||C.decorationCells(scene));let next;for(let i=0;i<20;i++){next=C.decorationCells(scene,Math.floor(Math.random()*233280));if(key(next)!==old)break;}scene.decorations=next;});decorationSelection=null;scheduleDraw();notify(e('装饰位置已重新随机'));};
   for(const [id,mode] of [['edit-decoration','decoration'],['add-decoration','decoration-add'],['remove-decoration','decoration-remove']])$(id).onclick=()=>setTool(tool===mode?'select':mode);
