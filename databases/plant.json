@@ -227261,5 +227261,2081 @@
         "updated_at": "2026-12-05T18:00:57.025469Z"
       }
     ]
+  },
+  {
+    "id": 507219812,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 100,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-01T02:00:00Z",
+    "end_time": "2026-10-01T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:34.077083Z",
+    "updated_at": "2026-12-05T18:10:34.077083Z",
+    "trees": [
+      {
+        "tree_type": 100,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:34.077083Z",
+        "updated_at": "2026-12-05T18:10:34.077083Z"
+      },
+      {
+        "tree_type": 100,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:34.077083Z",
+        "updated_at": "2026-12-05T18:10:34.077083Z"
+      },
+      {
+        "tree_type": 100,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:34.077083Z",
+        "updated_at": "2026-12-05T18:10:34.077083Z"
+      },
+      {
+        "tree_type": 100,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:34.077083Z",
+        "updated_at": "2026-12-05T18:10:34.077083Z"
+      }
+    ]
+  },
+  {
+    "id": 507219846,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 182,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-01T06:00:00Z",
+    "end_time": "2026-10-01T08:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:40.585185Z",
+    "updated_at": "2026-12-05T18:10:40.585185Z",
+    "trees": [
+      {
+        "tree_type": 182,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:40.585185Z",
+        "updated_at": "2026-12-05T18:10:40.585185Z"
+      },
+      {
+        "tree_type": 182,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:40.585185Z",
+        "updated_at": "2026-12-05T18:10:40.585185Z"
+      },
+      {
+        "tree_type": 182,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:40.585185Z",
+        "updated_at": "2026-12-05T18:10:40.585185Z"
+      },
+      {
+        "tree_type": 182,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:40.585185Z",
+        "updated_at": "2026-12-05T18:10:40.585185Z"
+      }
+    ]
+  },
+  {
+    "id": 507219813,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 101,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-02T02:00:00Z",
+    "end_time": "2026-10-02T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:34.197981Z",
+    "updated_at": "2026-12-05T18:10:34.197981Z",
+    "trees": [
+      {
+        "tree_type": 101,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:34.197981Z",
+        "updated_at": "2026-12-05T18:10:34.197981Z"
+      },
+      {
+        "tree_type": 101,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:34.197981Z",
+        "updated_at": "2026-12-05T18:10:34.197981Z"
+      },
+      {
+        "tree_type": 101,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:34.197981Z",
+        "updated_at": "2026-12-05T18:10:34.197981Z"
+      },
+      {
+        "tree_type": 101,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:34.197981Z",
+        "updated_at": "2026-12-05T18:10:34.197981Z"
+      }
+    ]
+  },
+  {
+    "id": 507219847,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 183,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-02T06:00:00Z",
+    "end_time": "2026-10-02T08:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:40.702305Z",
+    "updated_at": "2026-12-05T18:10:40.702305Z",
+    "trees": [
+      {
+        "tree_type": 183,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:40.702305Z",
+        "updated_at": "2026-12-05T18:10:40.702305Z"
+      },
+      {
+        "tree_type": 183,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:40.702305Z",
+        "updated_at": "2026-12-05T18:10:40.702305Z"
+      },
+      {
+        "tree_type": 183,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:40.702305Z",
+        "updated_at": "2026-12-05T18:10:40.702305Z"
+      },
+      {
+        "tree_type": 183,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:40.702305Z",
+        "updated_at": "2026-12-05T18:10:40.702305Z"
+      }
+    ]
+  },
+  {
+    "id": 507219814,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 103,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-03T02:00:00Z",
+    "end_time": "2026-10-03T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:34.320904Z",
+    "updated_at": "2026-12-05T18:10:34.320904Z",
+    "trees": [
+      {
+        "tree_type": 103,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:34.320904Z",
+        "updated_at": "2026-12-05T18:10:34.320904Z"
+      },
+      {
+        "tree_type": 103,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:34.320904Z",
+        "updated_at": "2026-12-05T18:10:34.320904Z"
+      },
+      {
+        "tree_type": 103,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:34.320904Z",
+        "updated_at": "2026-12-05T18:10:34.320904Z"
+      },
+      {
+        "tree_type": 103,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:34.320904Z",
+        "updated_at": "2026-12-05T18:10:34.320904Z"
+      }
+    ]
+  },
+  {
+    "id": 507219848,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 184,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-03T06:00:00Z",
+    "end_time": "2026-10-03T08:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:40.827095Z",
+    "updated_at": "2026-12-05T18:10:40.827095Z",
+    "trees": [
+      {
+        "tree_type": 184,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:40.827095Z",
+        "updated_at": "2026-12-05T18:10:40.827095Z"
+      },
+      {
+        "tree_type": 184,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:40.827095Z",
+        "updated_at": "2026-12-05T18:10:40.827095Z"
+      },
+      {
+        "tree_type": 184,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:40.827095Z",
+        "updated_at": "2026-12-05T18:10:40.827095Z"
+      },
+      {
+        "tree_type": 184,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:40.827095Z",
+        "updated_at": "2026-12-05T18:10:40.827095Z"
+      }
+    ]
+  },
+  {
+    "id": 507219815,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 106,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-04T02:00:00Z",
+    "end_time": "2026-10-04T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:34.44369Z",
+    "updated_at": "2026-12-05T18:10:34.44369Z",
+    "trees": [
+      {
+        "tree_type": 106,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:34.44369Z",
+        "updated_at": "2026-12-05T18:10:34.44369Z"
+      },
+      {
+        "tree_type": 106,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:34.44369Z",
+        "updated_at": "2026-12-05T18:10:34.44369Z"
+      },
+      {
+        "tree_type": 106,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:34.44369Z",
+        "updated_at": "2026-12-05T18:10:34.44369Z"
+      },
+      {
+        "tree_type": 106,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:34.44369Z",
+        "updated_at": "2026-12-05T18:10:34.44369Z"
+      }
+    ]
+  },
+  {
+    "id": 507219849,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 185,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-04T06:00:00Z",
+    "end_time": "2026-10-04T08:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:40.951527Z",
+    "updated_at": "2026-12-05T18:10:40.951527Z",
+    "trees": [
+      {
+        "tree_type": 185,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:40.951527Z",
+        "updated_at": "2026-12-05T18:10:40.951527Z"
+      },
+      {
+        "tree_type": 185,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:40.951527Z",
+        "updated_at": "2026-12-05T18:10:40.951527Z"
+      },
+      {
+        "tree_type": 185,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:40.951527Z",
+        "updated_at": "2026-12-05T18:10:40.951527Z"
+      },
+      {
+        "tree_type": 185,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:40.951527Z",
+        "updated_at": "2026-12-05T18:10:40.951527Z"
+      }
+    ]
+  },
+  {
+    "id": 507219816,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 109,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-05T02:00:00Z",
+    "end_time": "2026-10-05T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:34.553298Z",
+    "updated_at": "2026-12-05T18:10:34.553298Z",
+    "trees": [
+      {
+        "tree_type": 109,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:34.553298Z",
+        "updated_at": "2026-12-05T18:10:34.553298Z"
+      },
+      {
+        "tree_type": 109,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:34.553298Z",
+        "updated_at": "2026-12-05T18:10:34.553298Z"
+      },
+      {
+        "tree_type": 109,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:34.553298Z",
+        "updated_at": "2026-12-05T18:10:34.553298Z"
+      },
+      {
+        "tree_type": 109,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:34.553298Z",
+        "updated_at": "2026-12-05T18:10:34.553298Z"
+      }
+    ]
+  },
+  {
+    "id": 507219850,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 187,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-05T06:00:00Z",
+    "end_time": "2026-10-05T08:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:41.258654Z",
+    "updated_at": "2026-12-05T18:10:41.258654Z",
+    "trees": [
+      {
+        "tree_type": 187,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:41.258654Z",
+        "updated_at": "2026-12-05T18:10:41.258654Z"
+      },
+      {
+        "tree_type": 187,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:41.258654Z",
+        "updated_at": "2026-12-05T18:10:41.258654Z"
+      },
+      {
+        "tree_type": 187,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:41.258654Z",
+        "updated_at": "2026-12-05T18:10:41.258654Z"
+      },
+      {
+        "tree_type": 187,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:41.258654Z",
+        "updated_at": "2026-12-05T18:10:41.258654Z"
+      }
+    ]
+  },
+  {
+    "id": 507219817,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 110,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-06T02:00:00Z",
+    "end_time": "2026-10-06T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:34.91102Z",
+    "updated_at": "2026-12-05T18:10:34.91102Z",
+    "trees": [
+      {
+        "tree_type": 110,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:34.91102Z",
+        "updated_at": "2026-12-05T18:10:34.91102Z"
+      },
+      {
+        "tree_type": 110,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:34.91102Z",
+        "updated_at": "2026-12-05T18:10:34.91102Z"
+      },
+      {
+        "tree_type": 110,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:34.91102Z",
+        "updated_at": "2026-12-05T18:10:34.91102Z"
+      },
+      {
+        "tree_type": 110,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:34.91102Z",
+        "updated_at": "2026-12-05T18:10:34.91102Z"
+      }
+    ]
+  },
+  {
+    "id": 507219818,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 111,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-07T02:00:00Z",
+    "end_time": "2026-10-07T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:35.049716Z",
+    "updated_at": "2026-12-05T18:10:35.049716Z",
+    "trees": [
+      {
+        "tree_type": 111,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:35.049716Z",
+        "updated_at": "2026-12-05T18:10:35.049716Z"
+      },
+      {
+        "tree_type": 111,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:35.049716Z",
+        "updated_at": "2026-12-05T18:10:35.049716Z"
+      },
+      {
+        "tree_type": 111,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:35.049716Z",
+        "updated_at": "2026-12-05T18:10:35.049716Z"
+      },
+      {
+        "tree_type": 111,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:35.049716Z",
+        "updated_at": "2026-12-05T18:10:35.049716Z"
+      }
+    ]
+  },
+  {
+    "id": 507219819,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 115,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-08T02:00:00Z",
+    "end_time": "2026-10-08T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:35.17371Z",
+    "updated_at": "2026-12-05T18:10:35.17371Z",
+    "trees": [
+      {
+        "tree_type": 115,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:35.17371Z",
+        "updated_at": "2026-12-05T18:10:35.17371Z"
+      },
+      {
+        "tree_type": 115,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:35.17371Z",
+        "updated_at": "2026-12-05T18:10:35.17371Z"
+      },
+      {
+        "tree_type": 115,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:35.17371Z",
+        "updated_at": "2026-12-05T18:10:35.17371Z"
+      },
+      {
+        "tree_type": 115,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:35.17371Z",
+        "updated_at": "2026-12-05T18:10:35.17371Z"
+      }
+    ]
+  },
+  {
+    "id": 507219820,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 116,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-09T02:00:00Z",
+    "end_time": "2026-10-09T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:35.288897Z",
+    "updated_at": "2026-12-05T18:10:35.288897Z",
+    "trees": [
+      {
+        "tree_type": 116,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:35.288897Z",
+        "updated_at": "2026-12-05T18:10:35.288897Z"
+      },
+      {
+        "tree_type": 116,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:35.288897Z",
+        "updated_at": "2026-12-05T18:10:35.288897Z"
+      },
+      {
+        "tree_type": 116,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:35.288897Z",
+        "updated_at": "2026-12-05T18:10:35.288897Z"
+      },
+      {
+        "tree_type": 116,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:35.288897Z",
+        "updated_at": "2026-12-05T18:10:35.288897Z"
+      }
+    ]
+  },
+  {
+    "id": 507219821,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 122,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-10T02:00:00Z",
+    "end_time": "2026-10-10T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:35.433988Z",
+    "updated_at": "2026-12-05T18:10:35.433988Z",
+    "trees": [
+      {
+        "tree_type": 122,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:35.433988Z",
+        "updated_at": "2026-12-05T18:10:35.433988Z"
+      },
+      {
+        "tree_type": 122,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:35.433988Z",
+        "updated_at": "2026-12-05T18:10:35.433988Z"
+      },
+      {
+        "tree_type": 122,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:35.433988Z",
+        "updated_at": "2026-12-05T18:10:35.433988Z"
+      },
+      {
+        "tree_type": 122,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:35.433988Z",
+        "updated_at": "2026-12-05T18:10:35.433988Z"
+      }
+    ]
+  },
+  {
+    "id": 507219822,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 125,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-11T02:00:00Z",
+    "end_time": "2026-10-11T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:35.749331Z",
+    "updated_at": "2026-12-05T18:10:35.749331Z",
+    "trees": [
+      {
+        "tree_type": 125,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:35.749331Z",
+        "updated_at": "2026-12-05T18:10:35.749331Z"
+      },
+      {
+        "tree_type": 125,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:35.749331Z",
+        "updated_at": "2026-12-05T18:10:35.749331Z"
+      },
+      {
+        "tree_type": 125,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:35.749331Z",
+        "updated_at": "2026-12-05T18:10:35.749331Z"
+      },
+      {
+        "tree_type": 125,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:35.749331Z",
+        "updated_at": "2026-12-05T18:10:35.749331Z"
+      }
+    ]
+  },
+  {
+    "id": 507219823,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 128,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-12T02:00:00Z",
+    "end_time": "2026-10-12T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:35.88055Z",
+    "updated_at": "2026-12-05T18:10:35.88055Z",
+    "trees": [
+      {
+        "tree_type": 128,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:35.88055Z",
+        "updated_at": "2026-12-05T18:10:35.88055Z"
+      },
+      {
+        "tree_type": 128,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:35.88055Z",
+        "updated_at": "2026-12-05T18:10:35.88055Z"
+      },
+      {
+        "tree_type": 128,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:35.88055Z",
+        "updated_at": "2026-12-05T18:10:35.88055Z"
+      },
+      {
+        "tree_type": 128,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:35.88055Z",
+        "updated_at": "2026-12-05T18:10:35.88055Z"
+      }
+    ]
+  },
+  {
+    "id": 507219824,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 129,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-13T02:00:00Z",
+    "end_time": "2026-10-13T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:36.037285Z",
+    "updated_at": "2026-12-05T18:10:36.037285Z",
+    "trees": [
+      {
+        "tree_type": 129,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:36.037285Z",
+        "updated_at": "2026-12-05T18:10:36.037285Z"
+      },
+      {
+        "tree_type": 129,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:36.037285Z",
+        "updated_at": "2026-12-05T18:10:36.037285Z"
+      },
+      {
+        "tree_type": 129,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:36.037285Z",
+        "updated_at": "2026-12-05T18:10:36.037285Z"
+      },
+      {
+        "tree_type": 129,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:36.037285Z",
+        "updated_at": "2026-12-05T18:10:36.037285Z"
+      }
+    ]
+  },
+  {
+    "id": 507219827,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 134,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-14T02:00:00Z",
+    "end_time": "2026-10-14T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:37.251867Z",
+    "updated_at": "2026-12-05T18:10:37.251867Z",
+    "trees": [
+      {
+        "tree_type": 134,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:37.251867Z",
+        "updated_at": "2026-12-05T18:10:37.251867Z"
+      },
+      {
+        "tree_type": 134,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:37.251867Z",
+        "updated_at": "2026-12-05T18:10:37.251867Z"
+      },
+      {
+        "tree_type": 134,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:37.251867Z",
+        "updated_at": "2026-12-05T18:10:37.251867Z"
+      },
+      {
+        "tree_type": 134,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:37.251867Z",
+        "updated_at": "2026-12-05T18:10:37.251867Z"
+      }
+    ]
+  },
+  {
+    "id": 507219828,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 136,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-15T02:00:00Z",
+    "end_time": "2026-10-15T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:37.373234Z",
+    "updated_at": "2026-12-05T18:10:37.373234Z",
+    "trees": [
+      {
+        "tree_type": 136,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:37.373234Z",
+        "updated_at": "2026-12-05T18:10:37.373234Z"
+      },
+      {
+        "tree_type": 136,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:37.373234Z",
+        "updated_at": "2026-12-05T18:10:37.373234Z"
+      },
+      {
+        "tree_type": 136,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:37.373234Z",
+        "updated_at": "2026-12-05T18:10:37.373234Z"
+      },
+      {
+        "tree_type": 136,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:37.373234Z",
+        "updated_at": "2026-12-05T18:10:37.373234Z"
+      }
+    ]
+  },
+  {
+    "id": 507219830,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 140,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-16T02:00:00Z",
+    "end_time": "2026-10-16T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:37.995165Z",
+    "updated_at": "2026-12-05T18:10:37.995165Z",
+    "trees": [
+      {
+        "tree_type": 140,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:37.995165Z",
+        "updated_at": "2026-12-05T18:10:37.995165Z"
+      },
+      {
+        "tree_type": 140,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:37.995165Z",
+        "updated_at": "2026-12-05T18:10:37.995165Z"
+      },
+      {
+        "tree_type": 140,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:37.995165Z",
+        "updated_at": "2026-12-05T18:10:37.995165Z"
+      },
+      {
+        "tree_type": 140,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:37.995165Z",
+        "updated_at": "2026-12-05T18:10:37.995165Z"
+      }
+    ]
+  },
+  {
+    "id": 507219831,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 145,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-17T02:00:00Z",
+    "end_time": "2026-10-17T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:38.14286Z",
+    "updated_at": "2026-12-05T18:10:38.14286Z",
+    "trees": [
+      {
+        "tree_type": 145,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:38.14286Z",
+        "updated_at": "2026-12-05T18:10:38.14286Z"
+      },
+      {
+        "tree_type": 145,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:38.14286Z",
+        "updated_at": "2026-12-05T18:10:38.14286Z"
+      },
+      {
+        "tree_type": 145,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:38.14286Z",
+        "updated_at": "2026-12-05T18:10:38.14286Z"
+      },
+      {
+        "tree_type": 145,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:38.14286Z",
+        "updated_at": "2026-12-05T18:10:38.14286Z"
+      }
+    ]
+  },
+  {
+    "id": 507219832,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 147,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-18T02:00:00Z",
+    "end_time": "2026-10-18T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:38.254018Z",
+    "updated_at": "2026-12-05T18:10:38.254018Z",
+    "trees": [
+      {
+        "tree_type": 147,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:38.254018Z",
+        "updated_at": "2026-12-05T18:10:38.254018Z"
+      },
+      {
+        "tree_type": 147,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:38.254018Z",
+        "updated_at": "2026-12-05T18:10:38.254018Z"
+      },
+      {
+        "tree_type": 147,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:38.254018Z",
+        "updated_at": "2026-12-05T18:10:38.254018Z"
+      },
+      {
+        "tree_type": 147,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:38.254018Z",
+        "updated_at": "2026-12-05T18:10:38.254018Z"
+      }
+    ]
+  },
+  {
+    "id": 507219833,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 148,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-19T02:00:00Z",
+    "end_time": "2026-10-19T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:38.34754Z",
+    "updated_at": "2026-12-05T18:10:38.34754Z",
+    "trees": [
+      {
+        "tree_type": 148,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:38.34754Z",
+        "updated_at": "2026-12-05T18:10:38.34754Z"
+      },
+      {
+        "tree_type": 148,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:38.34754Z",
+        "updated_at": "2026-12-05T18:10:38.34754Z"
+      },
+      {
+        "tree_type": 148,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:38.34754Z",
+        "updated_at": "2026-12-05T18:10:38.34754Z"
+      },
+      {
+        "tree_type": 148,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:38.34754Z",
+        "updated_at": "2026-12-05T18:10:38.34754Z"
+      }
+    ]
+  },
+  {
+    "id": 507219834,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 149,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-20T02:00:00Z",
+    "end_time": "2026-10-20T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:38.449392Z",
+    "updated_at": "2026-12-05T18:10:38.449392Z",
+    "trees": [
+      {
+        "tree_type": 149,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:38.449392Z",
+        "updated_at": "2026-12-05T18:10:38.449392Z"
+      },
+      {
+        "tree_type": 149,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:38.449392Z",
+        "updated_at": "2026-12-05T18:10:38.449392Z"
+      },
+      {
+        "tree_type": 149,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:38.449392Z",
+        "updated_at": "2026-12-05T18:10:38.449392Z"
+      },
+      {
+        "tree_type": 149,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:38.449392Z",
+        "updated_at": "2026-12-05T18:10:38.449392Z"
+      }
+    ]
+  },
+  {
+    "id": 507219835,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 150,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-21T02:00:00Z",
+    "end_time": "2026-10-21T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:38.775022Z",
+    "updated_at": "2026-12-05T18:10:38.775022Z",
+    "trees": [
+      {
+        "tree_type": 150,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:38.775022Z",
+        "updated_at": "2026-12-05T18:10:38.775022Z"
+      },
+      {
+        "tree_type": 150,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:38.775022Z",
+        "updated_at": "2026-12-05T18:10:38.775022Z"
+      },
+      {
+        "tree_type": 150,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:38.775022Z",
+        "updated_at": "2026-12-05T18:10:38.775022Z"
+      },
+      {
+        "tree_type": 150,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:38.775022Z",
+        "updated_at": "2026-12-05T18:10:38.775022Z"
+      }
+    ]
+  },
+  {
+    "id": 507219836,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 151,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-22T02:00:00Z",
+    "end_time": "2026-10-22T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:38.88999Z",
+    "updated_at": "2026-12-05T18:10:38.88999Z",
+    "trees": [
+      {
+        "tree_type": 151,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:38.88999Z",
+        "updated_at": "2026-12-05T18:10:38.88999Z"
+      },
+      {
+        "tree_type": 151,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:38.88999Z",
+        "updated_at": "2026-12-05T18:10:38.88999Z"
+      },
+      {
+        "tree_type": 151,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:38.88999Z",
+        "updated_at": "2026-12-05T18:10:38.88999Z"
+      },
+      {
+        "tree_type": 151,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:38.88999Z",
+        "updated_at": "2026-12-05T18:10:38.88999Z"
+      }
+    ]
+  },
+  {
+    "id": 507219837,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 152,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-23T02:00:00Z",
+    "end_time": "2026-10-23T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:39.037676Z",
+    "updated_at": "2026-12-05T18:10:39.037676Z",
+    "trees": [
+      {
+        "tree_type": 152,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:39.037676Z",
+        "updated_at": "2026-12-05T18:10:39.037676Z"
+      },
+      {
+        "tree_type": 152,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:39.037676Z",
+        "updated_at": "2026-12-05T18:10:39.037676Z"
+      },
+      {
+        "tree_type": 152,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:39.037676Z",
+        "updated_at": "2026-12-05T18:10:39.037676Z"
+      },
+      {
+        "tree_type": 152,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:39.037676Z",
+        "updated_at": "2026-12-05T18:10:39.037676Z"
+      }
+    ]
+  },
+  {
+    "id": 507219838,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 153,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-24T02:00:00Z",
+    "end_time": "2026-10-24T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:39.152036Z",
+    "updated_at": "2026-12-05T18:10:39.152036Z",
+    "trees": [
+      {
+        "tree_type": 153,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:39.152036Z",
+        "updated_at": "2026-12-05T18:10:39.152036Z"
+      },
+      {
+        "tree_type": 153,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:39.152036Z",
+        "updated_at": "2026-12-05T18:10:39.152036Z"
+      },
+      {
+        "tree_type": 153,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:39.152036Z",
+        "updated_at": "2026-12-05T18:10:39.152036Z"
+      },
+      {
+        "tree_type": 153,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:39.152036Z",
+        "updated_at": "2026-12-05T18:10:39.152036Z"
+      }
+    ]
+  },
+  {
+    "id": 507219839,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 154,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-25T02:00:00Z",
+    "end_time": "2026-10-25T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:39.290291Z",
+    "updated_at": "2026-12-05T18:10:39.290291Z",
+    "trees": [
+      {
+        "tree_type": 154,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:39.290291Z",
+        "updated_at": "2026-12-05T18:10:39.290291Z"
+      },
+      {
+        "tree_type": 154,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:39.290291Z",
+        "updated_at": "2026-12-05T18:10:39.290291Z"
+      },
+      {
+        "tree_type": 154,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:39.290291Z",
+        "updated_at": "2026-12-05T18:10:39.290291Z"
+      },
+      {
+        "tree_type": 154,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:39.290291Z",
+        "updated_at": "2026-12-05T18:10:39.290291Z"
+      }
+    ]
+  },
+  {
+    "id": 507219840,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 156,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-26T02:00:00Z",
+    "end_time": "2026-10-26T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:39.644804Z",
+    "updated_at": "2026-12-05T18:10:39.644804Z",
+    "trees": [
+      {
+        "tree_type": 156,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:39.644804Z",
+        "updated_at": "2026-12-05T18:10:39.644804Z"
+      },
+      {
+        "tree_type": 156,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:39.644804Z",
+        "updated_at": "2026-12-05T18:10:39.644804Z"
+      },
+      {
+        "tree_type": 156,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:39.644804Z",
+        "updated_at": "2026-12-05T18:10:39.644804Z"
+      },
+      {
+        "tree_type": 156,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:39.644804Z",
+        "updated_at": "2026-12-05T18:10:39.644804Z"
+      }
+    ]
+  },
+  {
+    "id": 507219841,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 157,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-27T02:00:00Z",
+    "end_time": "2026-10-27T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:39.748715Z",
+    "updated_at": "2026-12-05T18:10:39.748715Z",
+    "trees": [
+      {
+        "tree_type": 157,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:39.748715Z",
+        "updated_at": "2026-12-05T18:10:39.748715Z"
+      },
+      {
+        "tree_type": 157,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:39.748715Z",
+        "updated_at": "2026-12-05T18:10:39.748715Z"
+      },
+      {
+        "tree_type": 157,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:39.748715Z",
+        "updated_at": "2026-12-05T18:10:39.748715Z"
+      },
+      {
+        "tree_type": 157,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:39.748715Z",
+        "updated_at": "2026-12-05T18:10:39.748715Z"
+      }
+    ]
+  },
+  {
+    "id": 507219842,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 159,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-28T02:00:00Z",
+    "end_time": "2026-10-28T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:39.848699Z",
+    "updated_at": "2026-12-05T18:10:39.848699Z",
+    "trees": [
+      {
+        "tree_type": 159,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:39.848699Z",
+        "updated_at": "2026-12-05T18:10:39.848699Z"
+      },
+      {
+        "tree_type": 159,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:39.848699Z",
+        "updated_at": "2026-12-05T18:10:39.848699Z"
+      },
+      {
+        "tree_type": 159,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:39.848699Z",
+        "updated_at": "2026-12-05T18:10:39.848699Z"
+      },
+      {
+        "tree_type": 159,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:39.848699Z",
+        "updated_at": "2026-12-05T18:10:39.848699Z"
+      }
+    ]
+  },
+  {
+    "id": 507219843,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 177,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-29T02:00:00Z",
+    "end_time": "2026-10-29T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:39.969261Z",
+    "updated_at": "2026-12-05T18:10:39.969261Z",
+    "trees": [
+      {
+        "tree_type": 177,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:39.969261Z",
+        "updated_at": "2026-12-05T18:10:39.969261Z"
+      },
+      {
+        "tree_type": 177,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:39.969261Z",
+        "updated_at": "2026-12-05T18:10:39.969261Z"
+      },
+      {
+        "tree_type": 177,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:39.969261Z",
+        "updated_at": "2026-12-05T18:10:39.969261Z"
+      },
+      {
+        "tree_type": 177,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:39.969261Z",
+        "updated_at": "2026-12-05T18:10:39.969261Z"
+      }
+    ]
+  },
+  {
+    "id": 507219844,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 180,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-30T02:00:00Z",
+    "end_time": "2026-10-30T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:40.073136Z",
+    "updated_at": "2026-12-05T18:10:40.073136Z",
+    "trees": [
+      {
+        "tree_type": 180,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:40.073136Z",
+        "updated_at": "2026-12-05T18:10:40.073136Z"
+      },
+      {
+        "tree_type": 180,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:40.073136Z",
+        "updated_at": "2026-12-05T18:10:40.073136Z"
+      },
+      {
+        "tree_type": 180,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:40.073136Z",
+        "updated_at": "2026-12-05T18:10:40.073136Z"
+      },
+      {
+        "tree_type": 180,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:40.073136Z",
+        "updated_at": "2026-12-05T18:10:40.073136Z"
+      }
+    ]
+  },
+  {
+    "id": 507219845,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 181,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-10-31T02:00:00Z",
+    "end_time": "2026-10-31T04:00:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 7200,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 4,
+    "created_at": "2026-12-05T18:10:40.416965Z",
+    "updated_at": "2026-12-05T18:10:40.416965Z",
+    "trees": [
+      {
+        "tree_type": 181,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:10:40.416965Z",
+        "updated_at": "2026-12-05T18:10:40.416965Z"
+      },
+      {
+        "tree_type": 181,
+        "is_dead": false,
+        "phase": 5,
+        "created_at": "2026-12-05T18:10:40.416965Z",
+        "updated_at": "2026-12-05T18:10:40.416965Z"
+      },
+      {
+        "tree_type": 181,
+        "is_dead": false,
+        "phase": 6,
+        "created_at": "2026-12-05T18:10:40.416965Z",
+        "updated_at": "2026-12-05T18:10:40.416965Z"
+      },
+      {
+        "tree_type": 181,
+        "is_dead": false,
+        "phase": 7,
+        "created_at": "2026-12-05T18:10:40.416965Z",
+        "updated_at": "2026-12-05T18:10:40.416965Z"
+      }
+    ]
+  },
+  {
+    "id": 507219742,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 150,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-12-05T17:20:00Z",
+    "end_time": "2026-12-05T17:30:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 600,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 1,
+    "created_at": "2026-12-05T18:07:35.640959Z",
+    "updated_at": "2026-12-05T18:07:35.640959Z",
+    "trees": [
+      {
+        "tree_type": 150,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:07:35.640959Z",
+        "updated_at": "2026-12-05T18:07:35.640959Z"
+      }
+    ]
+  },
+  {
+    "id": 507219700,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 36,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-12-05T17:31:00Z",
+    "end_time": "2026-12-05T17:41:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 600,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 1,
+    "created_at": "2026-12-05T18:06:06.600123Z",
+    "updated_at": "2026-12-05T18:06:06.600123Z",
+    "trees": [
+      {
+        "tree_type": 36,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:06:06.600123Z",
+        "updated_at": "2026-12-05T18:06:06.600123Z"
+      }
+    ]
+  },
+  {
+    "id": 507219701,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 36,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-12-05T17:43:00Z",
+    "end_time": "2026-12-05T17:53:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 600,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 1,
+    "created_at": "2026-12-05T18:06:06.933656Z",
+    "updated_at": "2026-12-05T18:06:06.933656Z",
+    "trees": [
+      {
+        "tree_type": 36,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:06:06.933656Z",
+        "updated_at": "2026-12-05T18:06:06.933656Z"
+      }
+    ]
+  },
+  {
+    "id": 507219704,
+    "user_id": 12146,
+    "room_id": 0,
+    "tree_type_gid": 36,
+    "mode": "countdown",
+    "is_deep_focus": null,
+    "start_time": "2026-12-05T17:55:00Z",
+    "end_time": "2026-12-05T18:05:00Z",
+    "tag": 0,
+    "note": "",
+    "title": null,
+    "is_success": true,
+    "has_left": false,
+    "deleted": false,
+    "theme": 0,
+    "cheating": false,
+    "total_focus_duration": 600,
+    "session_id": null,
+    "session_participant_id": null,
+    "tree_count": 1,
+    "created_at": "2026-12-05T18:06:07.247943Z",
+    "updated_at": "2026-12-05T18:06:07.247943Z",
+    "trees": [
+      {
+        "tree_type": 36,
+        "is_dead": false,
+        "phase": 4,
+        "created_at": "2026-12-05T18:06:07.247943Z",
+        "updated_at": "2026-12-05T18:06:07.247943Z"
+      }
+    ]
   }
 ]
