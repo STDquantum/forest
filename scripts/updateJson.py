@@ -54,6 +54,7 @@ def printf(path, info, title = "info"):
 
 def update():
     printf(get_curpath() + "\\..\\databases\\plant.json", planted, "plant")
+    printf(get_curpath() + "\\..\\databases\\unlocked_tree_types.json", unlocked_tree_types, "unlocked_tree_types")
     printf(get_curpath() + "\\..\\databases\\user.json", user, "user")
     printf(get_curpath() + "\\..\\databases\\rooms.json", rooms, "rooms")
     printf(get_curpath() + "\\..\\databases\\purchases.json", purchases, "purchases")
@@ -62,11 +63,16 @@ def update():
     # printf(get_curpath() + "\\..\\databases\\followings.json", followings, "followings")
     # printf(get_curpath() + "\\..\\databases\\achievements.json", achievements, "achievements")
     
-if __name__ == "__main__":
+def load_config():
     userId = 12146
     baseUrl = "https://forest-china.upwardsware.com/api/v1/"
     authenticate_token = "K4aLfcqU2UDi7WoIysrPLw"
-    Authorization = "Bearer eyJraWQiOiIxZGQ3YzRjYi03ZmMwLTRhYWEtODhkMC0zMDE2NDgwNzkwZjciLCJhbGciOiJFUzI1NiJ9.eyJpc3MiOiJ1cHdhcmRzd2FyZS5zZWVrcmF1dGgiLCJhdWQiOiJ1cHdhcmRzd2FyZS5mb3Jlc3QiLCJzdWIiOiIyMjhjZWFkOS1mMmFkLTQ4MzgtYWFjMS1jNzBhMzNkOWMwOTYiLCJleHAiOjE3NDYyNDQyMTgsIm5iZiI6MTc0NjI0MDYxOCwiaWF0IjoxNzQ2MjQwNjE4LCJqdGkiOiI2ZjRhOWRjMi05NTIwLTQzM2UtYTgyMC1lNjMxNjQ3N2ExNjgiLCJuYW1lIjoi5piv5bCP56yR5LqGIiwiZW1haWwiOiI0MDU3MjAzMjlAcXEuY29tIiwiYmlydGhkYXkiOiIyMDA0LTEyLTEyIDAwOjAwOjAwIFVUQyIsInNjb3BlIjoiLyJ9.VBo2Ilck_Wcv6w-a2mmg3Yd7RlhTHtoBuCSwcJPdrLJIdQI5g__VG27HgV53LITPGJIPeDSaxM6BnEKszbvPBg"
-    cookie = "intercom-id-y1kzl408=33fee35a-84e9-4d1e-92ae-84f1609c8ad8; intercom-session-y1kzl408=; intercom-device-id-y1kzl408=3dcb1d82-4928-4f77-aa1b-a82e79a194ba"
+    Authorization = 'Bearer eyJraWQiOiIxZGQ3YzRjYi03ZmMwLTRhYWEtODhkMC0zMDE2NDgwNzkwZjciLCJhbGciOiJFUzI1NiJ9.eyJpc3MiOiJ1cHdhcmRzd2FyZS5zZWVrcmF1dGgiLCJhdWQiOiJ1cHdhcmRzd2FyZS5mb3Jlc3QiLCJzdWIiOiIyMjhjZWFkOS1mMmFkLTQ4MzgtYWFjMS1jNzBhMzNkOWMwOTYiLCJleHAiOjE3OTY0OTYyNTMsIm5iZiI6MTc5NjQ5MjY1MywiaWF0IjoxNzk2NDkyNjUzLCJqdGkiOiI4NzI4YWMxMi1hZDJmLTQ5NWQtOGJkNi1jMGY5ZDRmNWQ5OTYiLCJzZXNzaW9uX2lkIjoiNTU3N2QzNWItMmRlOC00N2JlLTgxNWMtNGE5OWZkYmNiMmI2IiwibmFtZSI6IuaYr-Wwj-eskeS6hiIsImVtYWlsIjoiNDA1NzIwMzI5QHFxLmNvbSIsImJpcnRoZGF5IjoiMjAwNC0xMi0xMiAwMDowMDowMCBVVEMiLCJzc29fcHJvdmlkZXIiOiJzZWVrcmF1dGgiLCJzY29wZSI6Ii8ifQ.E0F42mDcQvdYfcj0VWKAyAcxiZg-OddnB57V0LpiP8gAp2oZXBN1rWUpy68DPP6yROJb7wd9c-3_196WNOGiWA'
+    cookie = "intercom-id-y1kzl408=1e27ac7c-76b2-47bb-8993-a0787d4b0916; intercom-device-id-y1kzl408=260d60b3-e173-4152-83c6-525644066c02"
     """"from_date" : time.strftime("%Y-%m-%dT%H:%M:%S.000Z", time.localtime())"""
+    return baseUrl, userId, Authorization, cookie
+
+
+if __name__ == "__main__":
+    baseUrl, userId, Authorization, cookie = load_config()
     update()
