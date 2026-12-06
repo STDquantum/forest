@@ -1,272 +1,1605 @@
 [
     {
         "id": 1,
+        "aid": 1,
+        "parent_aid": null,
+        "stage": 0,
         "title": "planting_time_4h",
-        "reward_type": 0,
-        "amount": 200,
-        "goal": 4,
-        "progress": 4,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.440Z",
+        "updated_at": "2020-09-23T02:11:40.440Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 1520984,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 1,
+                "title": "planting_time_4h",
+                "reward_type": "reward_coin",
+                "amount": 200,
+                "goal": 4,
+                "created_at": "2016-06-13T03:44:42.272Z",
+                "updated_at": "2020-09-23T02:11:40.445Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 1,
+                "goal_type": "unknown",
+                "target": 4,
+                "progress": {
+                    "id": 61704,
+                    "progress": 4,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 1,
+                    "created_at": "2020-05-25T09:34:22.053Z",
+                    "updated_at": "2020-05-25T09:35:48.107Z",
+                    "completed_at": "2020-05-25T09:34:22.058Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 1,
+                "achievement_id": 1,
+                "reward_type": "reward_coin",
+                "amount": 200,
+                "created_at": "2020-09-23T02:11:40.462Z",
+                "updated_at": "2020-09-23T02:11:40.462Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61433,
+            "user_id": 12146,
+            "achievement_aid": 1,
+            "state": "rewarded",
+            "completed_at": "2020-09-26T06:17:26.010Z",
+            "created_at": "2020-09-26T06:17:25.880Z",
+            "updated_at": "2020-09-26T06:17:26.051Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 2,
+        "aid": 2,
+        "parent_aid": null,
+        "stage": 0,
         "title": "planting_time_3d",
-        "reward_type": 0,
-        "amount": 300,
-        "goal": 3,
-        "progress": 3,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.465Z",
+        "updated_at": "2020-09-23T02:11:40.465Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 758526,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 2,
+                "title": "planting_time_3d",
+                "reward_type": "reward_coin",
+                "amount": 300,
+                "goal": 3,
+                "created_at": "2016-06-13T03:44:56.324Z",
+                "updated_at": "2020-09-23T02:11:40.467Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 2,
+                "goal_type": "unknown",
+                "target": 3,
+                "progress": {
+                    "id": 61705,
+                    "progress": 3,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 2,
+                    "created_at": "2020-05-25T09:34:22.062Z",
+                    "updated_at": "2020-05-25T09:35:58.747Z",
+                    "completed_at": "2020-05-25T09:34:22.067Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 2,
+                "achievement_id": 2,
+                "reward_type": "reward_coin",
+                "amount": 300,
+                "created_at": "2020-09-23T02:11:40.471Z",
+                "updated_at": "2020-09-23T02:11:40.471Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61434,
+            "user_id": 12146,
+            "achievement_aid": 2,
+            "state": "rewarded",
+            "completed_at": "2020-09-26T06:17:26.073Z",
+            "created_at": "2020-09-26T06:17:25.888Z",
+            "updated_at": "2020-09-26T06:17:26.093Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 3,
+        "aid": 3,
+        "parent_aid": null,
+        "stage": 0,
         "title": "planting_time_7d",
-        "reward_type": 0,
-        "amount": 400,
-        "goal": 7,
-        "progress": 7,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.474Z",
+        "updated_at": "2020-09-23T02:11:40.474Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 554041,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 3,
+                "title": "planting_time_7d",
+                "reward_type": "reward_coin",
+                "amount": 400,
+                "goal": 7,
+                "created_at": "2016-06-13T03:45:12.856Z",
+                "updated_at": "2020-09-23T02:11:40.475Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 3,
+                "goal_type": "unknown",
+                "target": 7,
+                "progress": {
+                    "id": 61706,
+                    "progress": 7,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 3,
+                    "created_at": "2020-05-25T09:34:22.071Z",
+                    "updated_at": "2020-06-26T07:47:53.823Z",
+                    "completed_at": "2020-06-26T06:19:46.851Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 3,
+                "achievement_id": 3,
+                "reward_type": "reward_coin",
+                "amount": 400,
+                "created_at": "2020-09-23T02:11:40.478Z",
+                "updated_at": "2020-09-23T02:11:40.478Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61435,
+            "user_id": 12146,
+            "achievement_aid": 3,
+            "state": "rewarded",
+            "completed_at": "2020-09-26T06:17:26.107Z",
+            "created_at": "2020-09-26T06:17:25.894Z",
+            "updated_at": "2020-09-26T06:17:26.122Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 4,
+        "aid": 4,
+        "parent_aid": null,
+        "stage": 0,
         "title": "planting_time_15d",
-        "reward_type": 0,
-        "amount": 500,
-        "goal": 15,
-        "progress": 15,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.481Z",
+        "updated_at": "2020-09-23T02:11:40.481Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 377445,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 4,
+                "title": "planting_time_15d",
+                "reward_type": "reward_coin",
+                "amount": 500,
+                "goal": 15,
+                "created_at": "2016-06-13T03:45:58.467Z",
+                "updated_at": "2020-09-23T02:11:40.483Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 4,
+                "goal_type": "unknown",
+                "target": 15,
+                "progress": {
+                    "id": 61707,
+                    "progress": 15,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 4,
+                    "created_at": "2020-05-25T09:34:22.031Z",
+                    "updated_at": "2020-08-02T08:58:48.022Z",
+                    "completed_at": "2020-08-01T13:23:26.406Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 4,
+                "achievement_id": 4,
+                "reward_type": "reward_coin",
+                "amount": 500,
+                "created_at": "2020-09-23T02:11:40.486Z",
+                "updated_at": "2020-09-23T02:11:40.486Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61436,
+            "user_id": 12146,
+            "achievement_aid": 4,
+            "state": "rewarded",
+            "completed_at": "2020-09-26T06:17:26.130Z",
+            "created_at": "2020-09-26T06:17:25.896Z",
+            "updated_at": "2020-09-26T06:17:26.152Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 5,
+        "aid": 5,
+        "parent_aid": null,
+        "stage": 0,
         "title": "planting_time_30d",
-        "reward_type": 0,
-        "amount": 1000,
-        "goal": 30,
-        "progress": 30,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.489Z",
+        "updated_at": "2020-09-23T02:11:40.489Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 232368,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 5,
+                "title": "planting_time_30d",
+                "reward_type": "reward_coin",
+                "amount": 1000,
+                "goal": 30,
+                "created_at": "2016-06-13T03:46:19.766Z",
+                "updated_at": "2020-09-23T02:11:40.490Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 5,
+                "goal_type": "unknown",
+                "target": 30,
+                "progress": {
+                    "id": 61708,
+                    "progress": 30,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 5,
+                    "created_at": "2020-05-25T09:34:22.104Z",
+                    "updated_at": "2020-10-12T05:46:35.271Z",
+                    "completed_at": "2020-09-08T12:56:18.913Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 5,
+                "achievement_id": 5,
+                "reward_type": "reward_coin",
+                "amount": 1000,
+                "created_at": "2020-09-23T02:11:40.494Z",
+                "updated_at": "2020-09-23T02:11:40.494Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61437,
+            "user_id": 12146,
+            "achievement_aid": 5,
+            "state": "rewarded",
+            "completed_at": "2020-09-26T06:17:26.160Z",
+            "created_at": "2020-09-26T06:17:25.907Z",
+            "updated_at": "2020-10-12T05:46:35.267Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 6,
+        "aid": 6,
+        "parent_aid": null,
+        "stage": 0,
         "title": "continuous_3",
-        "reward_type": 0,
-        "amount": 100,
-        "goal": 3,
-        "progress": 3,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.497Z",
+        "updated_at": "2020-09-23T02:11:40.497Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 1191365,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 6,
+                "title": "continuous_3",
+                "reward_type": "reward_coin",
+                "amount": 100,
+                "goal": 3,
+                "created_at": "2016-06-13T03:46:31.399Z",
+                "updated_at": "2020-09-23T02:11:40.498Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 6,
+                "goal_type": "duration",
+                "target": 3,
+                "progress": {
+                    "id": 61709,
+                    "progress": 3,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 6,
+                    "created_at": "2020-05-25T09:34:22.034Z",
+                    "updated_at": "2020-05-25T09:35:34.555Z",
+                    "completed_at": "2020-05-25T09:34:22.041Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 6,
+                "achievement_id": 6,
+                "reward_type": "reward_coin",
+                "amount": 100,
+                "created_at": "2020-09-23T02:11:40.501Z",
+                "updated_at": "2020-09-23T02:11:40.501Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61438,
+            "user_id": 12146,
+            "achievement_aid": 6,
+            "state": "rewarded",
+            "completed_at": "2020-09-26T06:17:26.181Z",
+            "created_at": "2020-09-26T06:17:25.910Z",
+            "updated_at": "2020-09-26T06:17:26.200Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 7,
+        "aid": 7,
+        "parent_aid": null,
+        "stage": 0,
         "title": "continuous_7",
-        "reward_type": 0,
-        "amount": 300,
-        "goal": 7,
-        "progress": 7,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.504Z",
+        "updated_at": "2020-09-23T02:11:40.504Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 741992,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 7,
+                "title": "continuous_7",
+                "reward_type": "reward_coin",
+                "amount": 300,
+                "goal": 7,
+                "created_at": "2016-06-13T03:46:38.170Z",
+                "updated_at": "2020-09-23T02:11:40.506Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 7,
+                "goal_type": "duration",
+                "target": 7,
+                "progress": {
+                    "id": 61710,
+                    "progress": 7,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 7,
+                    "created_at": "2020-05-25T09:34:22.043Z",
+                    "updated_at": "2020-05-29T00:26:56.126Z",
+                    "completed_at": "2020-05-28T08:26:05.947Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 7,
+                "achievement_id": 7,
+                "reward_type": "reward_coin",
+                "amount": 300,
+                "created_at": "2020-09-23T02:11:40.509Z",
+                "updated_at": "2020-09-23T02:11:40.509Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61439,
+            "user_id": 12146,
+            "achievement_aid": 7,
+            "state": "rewarded",
+            "completed_at": "2020-09-26T06:17:26.212Z",
+            "created_at": "2020-09-26T06:17:25.913Z",
+            "updated_at": "2020-09-26T06:17:26.242Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 8,
+        "aid": 8,
+        "parent_aid": null,
+        "stage": 0,
         "title": "continuous_30",
-        "reward_type": 0,
-        "amount": 1000,
-        "goal": 30,
-        "progress": 30,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.512Z",
+        "updated_at": "2020-09-23T02:11:40.512Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 230659,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 8,
+                "title": "continuous_30",
+                "reward_type": "reward_coin",
+                "amount": 1000,
+                "goal": 30,
+                "created_at": "2016-06-13T03:46:49.164Z",
+                "updated_at": "2020-09-23T02:11:40.514Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 8,
+                "goal_type": "duration",
+                "target": 30,
+                "progress": {
+                    "id": 61711,
+                    "progress": 30,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 8,
+                    "created_at": "2020-05-25T09:34:22.108Z",
+                    "updated_at": "2021-08-09T04:40:14.671Z",
+                    "completed_at": "2021-08-09T04:39:23.512Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 8,
+                "achievement_id": 8,
+                "reward_type": "reward_coin",
+                "amount": 1000,
+                "created_at": "2020-09-23T02:11:40.517Z",
+                "updated_at": "2020-09-23T02:11:40.517Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61458,
+            "user_id": 12146,
+            "achievement_aid": 8,
+            "state": "rewarded",
+            "completed_at": "2021-08-09T04:39:23.564Z",
+            "created_at": "2020-09-26T06:17:25.928Z",
+            "updated_at": "2021-08-09T04:40:14.668Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 9,
+        "aid": 9,
+        "parent_aid": null,
+        "stage": 0,
         "title": "friend_number_5",
-        "reward_type": 0,
-        "amount": 100,
-        "goal": 5,
-        "progress": 5,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.520Z",
+        "updated_at": "2020-09-23T02:11:40.520Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 132250,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 9,
+                "title": "friend_number_5",
+                "reward_type": "reward_coin",
+                "amount": 100,
+                "goal": 5,
+                "created_at": "2016-06-13T03:46:58.560Z",
+                "updated_at": "2020-09-23T02:11:40.521Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 9,
+                "goal_type": "duration",
+                "target": 5,
+                "progress": {
+                    "id": 61712,
+                    "progress": 5,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 9,
+                    "created_at": "2020-05-25T09:34:22.048Z",
+                    "updated_at": "2021-05-03T07:44:24.860Z",
+                    "completed_at": "2021-05-03T07:44:07.145Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 9,
+                "achievement_id": 9,
+                "reward_type": "reward_coin",
+                "amount": 100,
+                "created_at": "2020-09-23T02:11:40.524Z",
+                "updated_at": "2020-09-23T02:11:40.524Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61454,
+            "user_id": 12146,
+            "achievement_aid": 9,
+            "state": "rewarded",
+            "completed_at": "2021-05-03T07:44:07.193Z",
+            "created_at": "2020-09-26T06:17:25.933Z",
+            "updated_at": "2021-05-03T07:44:24.854Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 10,
+        "aid": 10,
+        "parent_aid": null,
+        "stage": 0,
         "title": "friend_number_15",
-        "reward_type": 0,
-        "amount": 300,
-        "goal": 15,
-        "progress": 15,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.527Z",
+        "updated_at": "2020-09-23T02:11:40.527Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 63841,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 10,
+                "title": "friend_number_15",
+                "reward_type": "reward_coin",
+                "amount": 300,
+                "goal": 15,
+                "created_at": "2016-06-13T03:47:05.908Z",
+                "updated_at": "2020-09-23T02:11:40.529Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 10,
+                "goal_type": "duration",
+                "target": 15,
+                "progress": {
+                    "id": 61713,
+                    "progress": 15,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 10,
+                    "created_at": "2020-05-25T09:34:22.092Z",
+                    "updated_at": "2021-08-11T07:36:37.531Z",
+                    "completed_at": "2021-08-11T07:19:36.577Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 10,
+                "achievement_id": 10,
+                "reward_type": "reward_coin",
+                "amount": 300,
+                "created_at": "2020-09-23T02:11:40.532Z",
+                "updated_at": "2020-09-23T02:11:40.532Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61440,
+            "user_id": 12146,
+            "achievement_aid": 10,
+            "state": "rewarded",
+            "completed_at": "2021-08-11T07:19:36.640Z",
+            "created_at": "2020-09-26T06:17:25.936Z",
+            "updated_at": "2021-08-11T07:36:37.520Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 11,
+        "aid": 11,
+        "parent_aid": null,
+        "stage": 0,
         "title": "friend_number_30",
-        "reward_type": 0,
-        "amount": 500,
-        "goal": 30,
-        "progress": 30,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.535Z",
+        "updated_at": "2020-09-23T02:11:40.535Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 40517,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 11,
+                "title": "friend_number_30",
+                "reward_type": "reward_coin",
+                "amount": 500,
+                "goal": 30,
+                "created_at": "2016-06-13T03:47:13.627Z",
+                "updated_at": "2020-09-23T02:11:40.536Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 11,
+                "goal_type": "duration",
+                "target": 30,
+                "progress": {
+                    "id": 61714,
+                    "progress": 30,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 11,
+                    "created_at": "2020-05-25T09:34:22.100Z",
+                    "updated_at": "2021-08-12T22:38:17.879Z",
+                    "completed_at": "2021-08-12T22:37:48.719Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 11,
+                "achievement_id": 11,
+                "reward_type": "reward_coin",
+                "amount": 500,
+                "created_at": "2020-09-23T02:11:40.539Z",
+                "updated_at": "2020-09-23T02:11:40.539Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61441,
+            "user_id": 12146,
+            "achievement_aid": 11,
+            "state": "rewarded",
+            "completed_at": "2021-08-12T22:37:48.765Z",
+            "created_at": "2020-09-26T06:17:25.941Z",
+            "updated_at": "2021-08-12T22:38:17.873Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 12,
+        "aid": 12,
+        "parent_aid": null,
+        "stage": 0,
         "title": "share_count_10",
-        "reward_type": 0,
-        "amount": 200,
-        "goal": 10,
-        "progress": 10,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.542Z",
+        "updated_at": "2020-09-23T02:11:40.542Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 186035,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 12,
+                "title": "share_count_10",
+                "reward_type": "reward_coin",
+                "amount": 200,
+                "goal": 10,
+                "created_at": "2016-06-13T03:47:20.828Z",
+                "updated_at": "2020-09-23T02:11:40.544Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 12,
+                "goal_type": "duration",
+                "target": 10,
+                "progress": {
+                    "id": 61715,
+                    "progress": 10,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 12,
+                    "created_at": "2020-05-25T09:34:22.078Z",
+                    "updated_at": "2020-05-29T02:21:35.849Z",
+                    "completed_at": "2020-05-29T00:26:44.277Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 12,
+                "achievement_id": 12,
+                "reward_type": "reward_coin",
+                "amount": 200,
+                "created_at": "2020-09-23T02:11:40.547Z",
+                "updated_at": "2020-09-23T02:11:40.547Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61442,
+            "user_id": 12146,
+            "achievement_aid": 12,
+            "state": "rewarded",
+            "completed_at": "2020-09-26T06:17:26.288Z",
+            "created_at": "2020-09-26T06:17:25.947Z",
+            "updated_at": "2020-09-26T06:17:26.326Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 13,
+        "aid": 13,
+        "parent_aid": null,
+        "stage": 0,
         "title": "unlock_number_6",
-        "reward_type": 0,
-        "amount": 1000,
-        "goal": 6,
-        "progress": 6,
-        "progress_state": 2
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.550Z",
+        "updated_at": "2020-09-23T02:11:40.550Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 664842,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 13,
+                "title": "unlock_number_6",
+                "reward_type": "reward_coin",
+                "amount": 1000,
+                "goal": 6,
+                "created_at": "2016-06-13T03:47:27.027Z",
+                "updated_at": "2020-09-23T02:11:40.552Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 13,
+                "goal_type": "duration",
+                "target": 6,
+                "progress": {
+                    "id": 61716,
+                    "progress": 6,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 13,
+                    "created_at": "2020-05-25T09:34:22.113Z",
+                    "updated_at": "2020-07-05T05:46:28.124Z",
+                    "completed_at": "2020-07-01T15:35:41.672Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 13,
+                "achievement_id": 13,
+                "reward_type": "reward_coin",
+                "amount": 1000,
+                "created_at": "2020-09-23T02:11:40.555Z",
+                "updated_at": "2020-09-23T02:11:40.555Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61443,
+            "user_id": 12146,
+            "achievement_aid": 13,
+            "state": "rewarded",
+            "completed_at": "2020-09-26T06:17:26.341Z",
+            "created_at": "2020-09-26T06:17:25.950Z",
+            "updated_at": "2020-09-26T06:17:26.363Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 14,
+        "aid": 14,
+        "parent_aid": null,
+        "stage": 0,
         "title": "ranking_top_100",
-        "reward_type": 0,
-        "amount": 300,
-        "goal": 1,
-        "progress": 0,
-        "progress_state": 0
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.558Z",
+        "updated_at": "2020-09-23T02:11:40.558Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 9037,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 14,
+                "title": "ranking_top_100",
+                "reward_type": "reward_coin",
+                "amount": 300,
+                "goal": 1,
+                "created_at": "2016-06-13T03:47:32.178Z",
+                "updated_at": "2020-09-23T02:11:40.559Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 14,
+                "goal_type": "counting",
+                "target": 1,
+                "progress": {
+                    "id": 61717,
+                    "progress": 0,
+                    "progress_state": "uncompleted",
+                    "user_id": 12146,
+                    "goal_id": 14,
+                    "created_at": "2020-05-25T09:34:22.082Z",
+                    "updated_at": "2020-05-25T09:34:22.082Z",
+                    "completed_at": null
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 14,
+                "achievement_id": 14,
+                "reward_type": "reward_coin",
+                "amount": 300,
+                "created_at": "2020-09-23T02:11:40.562Z",
+                "updated_at": "2020-09-23T02:11:40.562Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61444,
+            "user_id": 12146,
+            "achievement_aid": 14,
+            "state": "uncompleted",
+            "completed_at": null,
+            "created_at": "2020-09-26T06:17:25.953Z",
+            "updated_at": "2020-09-26T06:17:25.953Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 15,
+        "aid": 15,
+        "parent_aid": null,
+        "stage": 0,
         "title": "ranking_top_50",
-        "reward_type": 0,
-        "amount": 500,
-        "goal": 1,
-        "progress": 0,
-        "progress_state": 0
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.565Z",
+        "updated_at": "2020-09-23T02:11:40.565Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 6585,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 15,
+                "title": "ranking_top_50",
+                "reward_type": "reward_coin",
+                "amount": 500,
+                "goal": 1,
+                "created_at": "2016-06-13T03:47:39.344Z",
+                "updated_at": "2020-09-23T02:11:40.567Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 15,
+                "goal_type": "counting",
+                "target": 1,
+                "progress": {
+                    "id": 61718,
+                    "progress": 0,
+                    "progress_state": "uncompleted",
+                    "user_id": 12146,
+                    "goal_id": 15,
+                    "created_at": "2020-05-25T09:34:22.086Z",
+                    "updated_at": "2020-05-25T09:34:22.086Z",
+                    "completed_at": null
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 15,
+                "achievement_id": 15,
+                "reward_type": "reward_coin",
+                "amount": 500,
+                "created_at": "2020-09-23T02:11:40.570Z",
+                "updated_at": "2020-09-23T02:11:40.570Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61445,
+            "user_id": 12146,
+            "achievement_aid": 15,
+            "state": "uncompleted",
+            "completed_at": null,
+            "created_at": "2020-09-26T06:17:25.956Z",
+            "updated_at": "2020-09-26T06:17:25.956Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 16,
+        "aid": 16,
+        "parent_aid": null,
+        "stage": 0,
         "title": "ranking_top_10",
-        "reward_type": 0,
-        "amount": 1000,
-        "goal": 1,
-        "progress": 0,
-        "progress_state": 0
+        "state": "enabled",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.573Z",
+        "updated_at": "2020-09-23T02:11:40.573Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 2865,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 16,
+                "title": "ranking_top_10",
+                "reward_type": "reward_coin",
+                "amount": 1000,
+                "goal": 1,
+                "created_at": "2016-06-13T03:47:52.307Z",
+                "updated_at": "2020-09-23T02:11:40.574Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 16,
+                "goal_type": "counting",
+                "target": 1,
+                "progress": {
+                    "id": 61719,
+                    "progress": 0,
+                    "progress_state": "uncompleted",
+                    "user_id": 12146,
+                    "goal_id": 16,
+                    "created_at": "2020-05-25T09:34:22.117Z",
+                    "updated_at": "2020-05-25T09:34:22.117Z",
+                    "completed_at": null
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 16,
+                "achievement_id": 16,
+                "reward_type": "reward_coin",
+                "amount": 1000,
+                "created_at": "2020-09-23T02:11:40.577Z",
+                "updated_at": "2020-09-23T02:11:40.577Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61446,
+            "user_id": 12146,
+            "achievement_aid": 16,
+            "state": "uncompleted",
+            "completed_at": null,
+            "created_at": "2020-09-26T06:17:25.962Z",
+            "updated_at": "2020-09-26T06:17:25.962Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 21,
+        "aid": 21,
+        "parent_aid": null,
+        "stage": 0,
         "title": "2019_personality_test_event",
-        "reward_type": 2,
-        "amount": 0,
-        "goal": 1,
-        "progress": 1,
-        "progress_state": 2
-    },
-    {
-        "id": 23,
-        "title": "referral_1",
-        "reward_type": 0,
-        "amount": 0,
-        "goal": 1,
-        "progress": 1,
-        "progress_state": 2
-    },
-    {
-        "id": 24,
-        "title": "referral_3",
-        "reward_type": 0,
-        "amount": 0,
-        "goal": 3,
-        "progress": 1,
-        "progress_state": 0
-    },
-    {
-        "id": 25,
-        "title": "referral_5",
-        "reward_type": 0,
-        "amount": 0,
-        "goal": 5,
-        "progress": 1,
-        "progress_state": 0
+        "state": "expired",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-09-23T02:11:40.609Z",
+        "updated_at": "2021-01-25T09:48:42.601Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 38432,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 21,
+                "title": "2019_personality_test_event",
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "goal": 1,
+                "created_at": "2019-12-09T07:57:24.534Z",
+                "updated_at": "2020-09-23T02:11:40.611Z",
+                "state": "hidden",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": true,
+                "achievement_id": 21,
+                "goal_type": "counting",
+                "target": 1,
+                "progress": {
+                    "id": 61720,
+                    "progress": 1,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 21,
+                    "created_at": "2020-05-25T09:34:22.120Z",
+                    "updated_at": "2021-01-02T05:07:52.499Z",
+                    "completed_at": "2021-01-02T05:07:15.112Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 21,
+                "achievement_id": 21,
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "created_at": "2020-09-23T02:11:40.614Z",
+                "updated_at": "2020-09-23T02:11:40.614Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61451,
+            "user_id": 12146,
+            "achievement_aid": 21,
+            "state": "rewarded",
+            "completed_at": "2021-01-02T05:07:15.133Z",
+            "created_at": "2020-09-26T06:17:25.971Z",
+            "updated_at": "2021-01-02T05:07:52.496Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 27,
+        "aid": 27,
+        "parent_aid": null,
+        "stage": 0,
         "title": "xmas_2020",
-        "reward_type": 3,
-        "amount": 108,
-        "goal": 1225,
-        "progress": 1225,
-        "progress_state": 2
+        "state": "expired",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2020-12-10T06:55:35.617Z",
+        "updated_at": "2021-01-08T06:46:05.094Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 63354,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 26,
+                "title": "xmas_2020",
+                "reward_type": "reward_product",
+                "amount": 108,
+                "goal": 1225,
+                "created_at": "2020-12-10T07:00:13.096Z",
+                "updated_at": "2020-12-10T07:00:13.096Z",
+                "state": "hidden_until_claimed",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 27,
+                "goal_type": "duration",
+                "target": 1225,
+                "progress": {
+                    "id": 61724,
+                    "progress": 1225,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 26,
+                    "created_at": "2020-12-12T08:24:07.108Z",
+                    "updated_at": "2020-12-22T12:24:16.051Z",
+                    "completed_at": "2020-12-19T08:11:56.078Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 26,
+                "achievement_id": 27,
+                "reward_type": "reward_product",
+                "amount": 108,
+                "created_at": "2020-12-10T07:00:29.691Z",
+                "updated_at": "2020-12-10T07:00:29.691Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61450,
+            "user_id": 12146,
+            "achievement_aid": 27,
+            "state": "rewarded",
+            "completed_at": "2020-12-19T08:11:56.188Z",
+            "created_at": "2020-12-12T08:24:07.331Z",
+            "updated_at": "2020-12-22T12:24:16.038Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 28,
+        "aid": 28,
+        "parent_aid": null,
+        "stage": 0,
         "title": "earth_day_2021",
-        "reward_type": 2,
-        "amount": 0,
-        "goal": 1,
-        "progress": 1,
-        "progress_state": 2
-    },
-    {
-        "id": 29,
-        "title": "boost_pitch_without_initial_coin",
-        "reward_type": 0,
-        "amount": 0,
-        "goal": 1,
-        "progress": 0,
-        "progress_state": 0
-    },
-    {
-        "id": 30,
-        "title": "boost_pitch_with_initial_coin",
-        "reward_type": 0,
-        "amount": 0,
-        "goal": 1,
-        "progress": 1,
-        "progress_state": 2
+        "state": "expired",
+        "judge_type": "on_demand",
+        "should_auto_claim": true,
+        "created_at": "2021-04-22T02:40:57.388Z",
+        "updated_at": "2021-08-09T09:23:45.166Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 31567,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 27,
+                "title": "earth_day_2021",
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "goal": 1,
+                "created_at": "2021-04-22T02:40:57.391Z",
+                "updated_at": "2021-04-22T02:40:57.391Z",
+                "state": "hidden_until_claimed",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": true,
+                "achievement_id": 28,
+                "goal_type": "boolean",
+                "target": 1,
+                "progress": {
+                    "id": 61725,
+                    "progress": 1,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 27,
+                    "created_at": "2021-04-25T04:07:49.283Z",
+                    "updated_at": "2021-04-25T04:17:44.847Z",
+                    "completed_at": "2021-04-25T04:17:44.678Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 27,
+                "achievement_id": 28,
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "created_at": "2021-04-22T02:40:57.409Z",
+                "updated_at": "2021-04-22T02:40:57.409Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61453,
+            "user_id": 12146,
+            "achievement_aid": 28,
+            "state": "rewarded",
+            "completed_at": "2021-04-25T04:17:44.810Z",
+            "created_at": "2021-04-25T04:07:49.387Z",
+            "updated_at": "2021-04-25T04:17:44.840Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 31,
+        "aid": 31,
+        "parent_aid": null,
+        "stage": 0,
         "title": "birthday_2021",
-        "reward_type": 0,
-        "amount": 0,
-        "goal": 420,
-        "progress": 420,
-        "progress_state": 2
+        "state": "expired",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2021-05-18T10:43:44.609Z",
+        "updated_at": "2021-08-09T09:23:33.514Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 69875,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 30,
+                "title": "birthday_2021",
+                "reward_type": "reward_coin",
+                "amount": 0,
+                "goal": 0,
+                "created_at": "2021-05-18T10:44:44.646Z",
+                "updated_at": "2021-05-18T10:44:44.646Z",
+                "state": "enabled",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 31,
+                "goal_type": "duration",
+                "target": 420,
+                "progress": {
+                    "id": 61728,
+                    "progress": 420,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 30,
+                    "created_at": "2021-05-24T09:52:59.400Z",
+                    "updated_at": "2021-05-24T09:57:15.363Z",
+                    "completed_at": "2021-05-24T09:52:59.414Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 29,
+                "achievement_id": 31,
+                "reward_type": "reward_product",
+                "amount": 121,
+                "created_at": "2021-05-18T10:47:01.107Z",
+                "updated_at": "2021-05-18T10:47:01.107Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 61457,
+            "user_id": 12146,
+            "achievement_aid": 31,
+            "state": "rewarded",
+            "completed_at": "2021-05-24T09:52:59.501Z",
+            "created_at": "2021-05-24T09:52:59.490Z",
+            "updated_at": "2021-05-24T09:57:15.357Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 32,
+        "aid": 32,
+        "parent_aid": null,
+        "stage": 0,
         "title": "new_year_2022",
-        "reward_type": 3,
-        "amount": 134,
-        "goal": 2022,
-        "progress": 2022,
-        "progress_state": 2
+        "state": "expired",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2022-01-06T23:54:12.452Z",
+        "updated_at": "2022-01-24T02:38:14.454Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 62616,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 31,
+                "title": "new_year_2022",
+                "reward_type": "reward_product",
+                "amount": 134,
+                "goal": 0,
+                "created_at": "2022-01-06T23:54:12.468Z",
+                "updated_at": "2022-03-03T07:13:07.358Z",
+                "state": "expired",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 32,
+                "goal_type": "duration",
+                "target": 2022,
+                "progress": {
+                    "id": 7022107,
+                    "progress": 2022,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 31,
+                    "created_at": "2022-01-13T08:20:20.915Z",
+                    "updated_at": "2022-01-14T09:40:07.976Z",
+                    "completed_at": "2022-01-14T09:40:03.004Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 30,
+                "achievement_id": 32,
+                "reward_type": "reward_product",
+                "amount": 134,
+                "created_at": "2022-01-06T23:54:12.476Z",
+                "updated_at": "2022-01-06T23:54:12.476Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 6835439,
+            "user_id": 12146,
+            "achievement_aid": 32,
+            "state": "rewarded",
+            "completed_at": "2022-01-14T09:40:03.020Z",
+            "created_at": "2022-01-13T08:20:20.968Z",
+            "updated_at": "2022-01-14T09:40:07.969Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 33,
+        "aid": 33,
+        "parent_aid": null,
+        "stage": 0,
         "title": "lantern_festival_2022",
-        "reward_type": 2,
-        "amount": 0,
-        "goal": 1,
-        "progress": 1,
-        "progress_state": 2
+        "state": "hidden_until_claimed",
+        "judge_type": "on_demand",
+        "should_auto_claim": true,
+        "created_at": "2022-02-14T23:50:55.384Z",
+        "updated_at": "2022-02-14T23:57:42.070Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 64937,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 32,
+                "title": "lantern_festival_2022",
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "goal": 0,
+                "created_at": "2022-02-14T23:50:55.396Z",
+                "updated_at": "2022-02-14T23:50:55.396Z",
+                "state": "hidden_until_claimed",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": true,
+                "achievement_id": 33,
+                "goal_type": "boolean",
+                "target": 1,
+                "progress": {
+                    "id": 10241750,
+                    "progress": 1,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 32,
+                    "created_at": "2022-02-15T10:04:13.123Z",
+                    "updated_at": "2022-02-16T02:28:31.948Z",
+                    "completed_at": "2022-02-16T02:28:31.903Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 31,
+                "achievement_id": 33,
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "created_at": "2022-02-14T23:50:55.405Z",
+                "updated_at": "2022-02-14T23:50:55.405Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 9920731,
+            "user_id": 12146,
+            "achievement_aid": 33,
+            "state": "rewarded",
+            "completed_at": "2022-02-16T02:28:31.925Z",
+            "created_at": "2022-02-15T10:04:13.164Z",
+            "updated_at": "2022-02-16T02:28:31.942Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 36,
+        "aid": 36,
+        "parent_aid": null,
+        "stage": 0,
         "title": "xmas_2022",
-        "reward_type": 2,
-        "amount": 0,
-        "goal": 1,
-        "progress": 1,
-        "progress_state": 2
+        "state": "hidden_until_claimed",
+        "judge_type": "on_demand",
+        "should_auto_claim": true,
+        "created_at": "2022-12-08T08:36:55.987Z",
+        "updated_at": "2022-12-08T08:36:55.987Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 295316,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 35,
+                "title": "xmas_2022",
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "goal": 1,
+                "created_at": "2022-12-08T08:37:08.536Z",
+                "updated_at": "2022-12-08T08:37:08.536Z",
+                "state": "hidden_until_claimed",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": true,
+                "achievement_id": 36,
+                "goal_type": "boolean",
+                "target": 1,
+                "progress": {
+                    "id": 20215266,
+                    "progress": 1,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 35,
+                    "created_at": "2022-12-09T03:33:48.060Z",
+                    "updated_at": "2022-12-11T01:56:43.934Z",
+                    "completed_at": "2022-12-11T01:56:43.899Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 34,
+                "achievement_id": 36,
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "created_at": "2022-12-08T08:37:16.426Z",
+                "updated_at": "2022-12-08T08:37:16.426Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 20837128,
+            "user_id": 12146,
+            "achievement_aid": 36,
+            "state": "rewarded",
+            "completed_at": "2022-12-11T01:56:43.916Z",
+            "created_at": "2022-12-09T03:33:48.128Z",
+            "updated_at": "2022-12-11T01:56:43.931Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 37,
+        "aid": 37,
+        "parent_aid": null,
+        "stage": 0,
         "title": "birthday_2023",
-        "reward_type": 2,
-        "amount": 0,
-        "goal": 1,
-        "progress": 1,
-        "progress_state": 2
+        "state": "hidden_until_claimed",
+        "judge_type": "on_demand",
+        "should_auto_claim": true,
+        "created_at": "2023-05-18T03:26:50.405Z",
+        "updated_at": "2023-05-18T03:26:50.405Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 46504,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 36,
+                "title": "birthday_2023",
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "goal": 1,
+                "created_at": "2023-05-18T03:27:05.240Z",
+                "updated_at": "2023-05-18T03:27:05.240Z",
+                "state": "hidden_until_claimed",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": true,
+                "achievement_id": 37,
+                "goal_type": "boolean",
+                "target": 1,
+                "progress": {
+                    "id": 23329551,
+                    "progress": 1,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 36,
+                    "created_at": "2023-05-19T15:29:09.936Z",
+                    "updated_at": "2023-05-28T16:25:14.247Z",
+                    "completed_at": "2023-05-28T16:25:14.196Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 35,
+                "achievement_id": 37,
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "created_at": "2023-05-18T03:27:47.823Z",
+                "updated_at": "2023-05-18T03:27:47.823Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 24412683,
+            "user_id": 12146,
+            "achievement_aid": 37,
+            "state": "rewarded",
+            "completed_at": "2023-05-28T16:25:14.219Z",
+            "created_at": "2023-05-19T15:29:09.985Z",
+            "updated_at": "2023-05-28T16:25:14.242Z"
+        },
+        "sub_achievements": []
     },
     {
         "id": 38,
+        "aid": 38,
+        "parent_aid": null,
+        "stage": 0,
         "title": "earthday_2024",
-        "reward_type": 3,
-        "amount": 150,
-        "goal": 422,
-        "progress": 422,
-        "progress_state": 2
+        "state": "expired",
+        "judge_type": "on_demand",
+        "should_auto_claim": false,
+        "created_at": "2024-04-18T06:01:33.105Z",
+        "updated_at": "2024-05-06T14:52:46.792Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 58016,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 37,
+                "title": "earthday_2024",
+                "reward_type": "reward_product",
+                "amount": 150,
+                "goal": 422,
+                "created_at": "2024-04-18T06:01:43.408Z",
+                "updated_at": "2024-04-18T11:09:25.867Z",
+                "state": "hidden_until_claimed",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 38,
+                "goal_type": "duration",
+                "target": 422,
+                "progress": {
+                    "id": 28231705,
+                    "progress": 422,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 37,
+                    "created_at": "2024-04-22T02:55:31.259Z",
+                    "updated_at": "2024-04-22T02:55:59.823Z",
+                    "completed_at": "2024-04-22T02:55:31.282Z"
+                }
+            }
+        ],
+        "rewards": [
+            {
+                "id": 36,
+                "achievement_id": 38,
+                "reward_type": "reward_gem",
+                "amount": 150,
+                "created_at": "2024-04-18T06:01:48.525Z",
+                "updated_at": "2024-04-18T06:01:48.525Z"
+            }
+        ],
+        "achievement_state": {
+            "id": 29908840,
+            "user_id": 12146,
+            "achievement_aid": 38,
+            "state": "rewarded",
+            "completed_at": "2024-04-22T02:55:31.312Z",
+            "created_at": "2024-04-22T02:55:31.299Z",
+            "updated_at": "2024-04-22T02:55:59.817Z"
+        },
+        "sub_achievements": []
+    },
+    {
+        "id": 39,
+        "aid": 39,
+        "parent_aid": null,
+        "stage": 0,
+        "title": "birthday_2024",
+        "state": "hidden_until_claimed",
+        "judge_type": "on_demand",
+        "should_auto_claim": true,
+        "created_at": "2024-05-23T01:07:57.059Z",
+        "updated_at": "2024-06-05T00:43:29.881Z",
+        "is_hidden_in_list": false,
+        "has_completed_user_count": 39375,
+        "reward_type": null,
+        "goals": [
+            {
+                "id": 38,
+                "title": "birthday_2024",
+                "reward_type": "reward_nothing",
+                "amount": 0,
+                "goal": 1,
+                "created_at": "2024-05-23T01:08:03.208Z",
+                "updated_at": "2024-05-23T01:08:03.208Z",
+                "state": "hidden",
+                "allow_judge_after_completed": false,
+                "should_auto_claim": false,
+                "achievement_id": 39,
+                "goal_type": "boolean",
+                "target": 1,
+                "progress": {
+                    "id": 28689318,
+                    "progress": 1,
+                    "progress_state": "rewarded",
+                    "user_id": 12146,
+                    "goal_id": 38,
+                    "created_at": "2024-05-23T11:29:35.796Z",
+                    "updated_at": "2024-05-28T10:27:39.163Z",
+                    "completed_at": "2024-05-28T03:21:14.406Z"
+                }
+            }
+        ],
+        "rewards": [],
+        "achievement_state": {
+            "id": 30420427,
+            "user_id": 12146,
+            "achievement_aid": 39,
+            "state": "rewarded",
+            "completed_at": "2024-05-28T03:21:14.431Z",
+            "created_at": "2024-05-23T11:29:35.829Z",
+            "updated_at": "2024-05-28T10:27:39.157Z"
+        },
+        "sub_achievements": []
     }
 ]
