@@ -2892,5 +2892,35 @@
             "growth": [1, 2, 3, 4],
             "forest": [4, 4, 4, 4]
         }
+    },
+    "188": {
+        "nameXML": "tree_type_188",
+        "nameZH": "柔粉星愿树",
+        "descriptionZH": "把心愿折进柔粉纸鹤，一起专注，让心愿慢慢长大！",
+        "nameEN": "Pink Starwish Tree",
+        "descriptionEN": "Fold a wish into a pink paper crane. Let’s focus together and help that wish grow!",
+        "nameFR": "Arbre rose aux souhaits étoilés",
+        "descriptionFR": "Glisse un souhait dans les plis d’une grue en papier rose. Concentrons-nous ensemble pour faire grandir ce souhait !",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
+    },
+    "189": {
+        "nameXML": "tree_type_189",
+        "nameZH": "雾蓝星愿树",
+        "descriptionZH": "雾蓝纸鹤捎来点点星光，陪你静下心，专注眼前的每一刻。",
+        "nameEN": "Blue Starwish Tree",
+        "descriptionEN": "Blue paper cranes carry a little starlight, keeping you company as you settle in and focus on the moment.",
+        "nameFR": "Arbre bleu aux souhaits étoilés",
+        "descriptionFR": "Les grues en papier bleu portent un peu de lumière des étoiles et te tiennent compagnie pendant que tu retrouves le calme et te concentres sur l’instant présent.",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
     }
 }
