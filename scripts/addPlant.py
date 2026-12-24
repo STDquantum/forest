@@ -39,17 +39,20 @@
 
 import argparse
 import json
+import re
 import sys
 from datetime import datetime, timezone
 
 import requests
 
 BASE_URL = 'https://forest-china.upwardsware.com/api/v1/'
-AUTHORIZATION = "Bearer eyJraWQiOiIxZGQ3YzRjYi03ZmMwLTRhYWEtODhkMC0zMDE2NDgwNzkwZjciLCJhbGciOiJFUzI1NiJ9.eyJpc3MiOiJ1cHdhcmRzd2FyZS5zZWVrcmF1dGgiLCJhdWQiOiJ1cHdhcmRzd2FyZS5mb3Jlc3QiLCJzdWIiOiIyMjhjZWFkOS1mMmFkLTQ4MzgtYWFjMS1jNzBhMzNkOWMwOTYiLCJleHAiOjE3OTY3MjA2ODUsIm5iZiI6MTc5NjcxNzA4NSwiaWF0IjoxNzk2NzE3MDg1LCJqdGkiOiIyYmRmZmU1Ny1mMzJiLTQ5ZjItOTNjZi1iMzY5ZmRlOTA2YjkiLCJzZXNzaW9uX2lkIjoiNTU3N2QzNWItMmRlOC00N2JlLTgxNWMtNGE5OWZkYmNiMmI2IiwibmFtZSI6IuaYr-Wwj-eskeS6hiIsImVtYWlsIjoiNDA1NzIwMzI5QHFxLmNvbSIsImJpcnRoZGF5IjoiMjAwNC0xMi0xMiAwMDowMDowMCBVVEMiLCJzc29fcHJvdmlkZXIiOiJzZWVrcmF1dGgiLCJzY29wZSI6Ii8ifQ.uiG5qKgxCyWuZa07xszhhMUSuVLCSoYB4pf-bE1DVO6R7eMrAsfWEYMXCjr1ZUILKjZOGtOJ-GC1OpM0njtQIQ"
+AUTHORIZATION = "Bearer eyJraWQiOiIxZGQ3YzRjYi03ZmMwLTRhYWEtODhkMC0zMDE2NDgwNzkwZjciLCJhbGciOiJFUzI1NiJ9.eyJpc3MiOiJ1cHdhcmRzd2FyZS5zZWVrcmF1dGgiLCJhdWQiOiJ1cHdhcmRzd2FyZS5mb3Jlc3QiLCJzdWIiOiIyMjhjZWFkOS1mMmFkLTQ4MzgtYWFjMS1jNzBhMzNkOWMwOTYiLCJleHAiOjE3OTgxMTUwNTAsIm5iZiI6MTc5ODExMTQ1MCwiaWF0IjoxNzk4MTExNDUwLCJqdGkiOiIzNWQ4ZTMxNy1mZjA3LTQzNjktOTdhMC1iYzI3MmEwZTVkNjMiLCJzZXNzaW9uX2lkIjoiNTU3N2QzNWItMmRlOC00N2JlLTgxNWMtNGE5OWZkYmNiMmI2IiwibmFtZSI6IuaYr-Wwj-eskeS6hiIsImVtYWlsIjoiNDA1NzIwMzI5QHFxLmNvbSIsImJpcnRoZGF5IjoiMjAwNC0xMi0xMiAwMDowMDowMCBVVEMiLCJzc29fcHJvdmlkZXIiOiJzZWVrcmF1dGgiLCJzY29wZSI6Ii8ifQ.t2yD70Oe60Dm5VcQTdQM8XT4qPiNfd5UzqezAy7KnFYK-BWv6CmrYiSPVdez91vopza-DHLzwyZ0NKkH0DbAgg"
 COOKIE = 'intercom-id-y1kzl408=1e27ac7c-76b2-47bb-8993-a0787d4b0916; intercom-device-id-y1kzl408=260d60b3-e173-4152-83c6-525644066c02'
 
 
 def parse_time(value):
+    # Python 3.10 accepts only 3 or 6 fractional digits. Forest trims trailing zeros.
+    value = re.sub(r"(T\d\d:\d\d:\d\d\.)(\d+)", lambda m: m[1] + m[2][:6].ljust(6, "0"), value)
     try:
         timestamp = datetime.fromisoformat(value.replace("Z", "+00:00"))
     except ValueError as exc:
