@@ -737,11 +737,11 @@
     },
     "47": {
         "nameXML": "star_grass",
-        "nameZH": "星星珊瑚",
+        "nameZH": "",
         "descriptionZH": "如果不投入一点爱，又怎能得到如此梦幻的我呢？",
-        "nameEN": "Star Coral",
+        "nameEN": "",
         "descriptionEN": "How can you get one as dreamlike as I am without giving your love?",
-        "nameFR": "Corail étoilé",
+        "nameFR": "",
         "descriptionFR": "\"Comment pouvez-vous en obtenir un aussi rêveur que moi sans me donner de l'amour ?\"",
         "phase": {
             "hasDead": true,
@@ -2916,6 +2916,66 @@
         "descriptionEN": "Blue paper cranes carry a little starlight, keeping you company as you settle in and focus on the moment.",
         "nameFR": "Arbre bleu aux souhaits étoilés",
         "descriptionFR": "Les grues en papier bleu portent un peu de lumière des étoiles et te tiennent compagnie pendant que tu retrouves le calme et te concentres sur l’instant présent.",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
+    },
+    "190": {
+        "nameXML": "tree_type_190",
+        "nameZH": "金黄星愿树",
+        "descriptionZH": "金黄叶间开出一朵朵小星星，那是你用专注点亮的心愿。",
+        "nameEN": "Golden Starwish Tree",
+        "descriptionEN": "Little stars bloom among golden leaves, each one a wish you lit up with focus.",
+        "nameFR": "Arbre doré aux souhaits étoilés",
+        "descriptionFR": "De petites étoiles éclosent parmi les feuilles dorées : chacune est un souhait que ta concentration a illuminé.",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
+    },
+    "191": {
+        "nameXML": "tree_type_191",
+        "nameZH": "枫香树",
+        "descriptionZH": "星形的叶子由绿转红，不急，你的专注也会慢慢变成最美的颜色！",
+        "nameEN": "Sweetgum",
+        "descriptionEN": "Star-shaped leaves turn from green to red. No rush, your focus will find its most beautiful color too!",
+        "nameFR": "Liquidambar",
+        "descriptionFR": "\"Les feuilles en forme d'étoile passent du vert au rouge. Rien ne presse : ta concentration trouvera elle aussi sa plus belle couleur !\"",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4, 5, 6, 7],
+            "forest": [4, 5, 6, 7]
+        }
+    },
+    "192": {
+        "nameXML": "tree_type_192",
+        "nameZH": "草莓",
+        "descriptionZH": "专注久一点，草莓就红一点。哎，那颗还没熟，先别偷吃！",
+        "nameEN": "Strawberry",
+        "descriptionEN": "\"The longer you focus, the redder I get. Hey, that one isn't ripe yet. No snacking!\"",
+        "nameFR": "Fraise",
+        "descriptionFR": "\"Plus tu te concentres, plus je rougis. Hé, celle-là n'est pas encore mûre. Pas touche !\"",
+        "phase": {
+            "hasDead": true,
+            "hasChristmas": false,
+            "growth": [1, 2, 3, 4],
+            "forest": [4, 4, 4, 4]
+        }
+    },
+    "193": {
+        "nameXML": "tree_type_193",
+        "nameZH": "镜面草",
+        "descriptionZH": "圆圆亮亮的叶片像一面面小镜子，照一下，你专注的样子真好看！",
+        "nameEN": "Pilea",
+        "descriptionEN": "Round, glossy leaves shine like little mirrors. Take a look: focus looks good on you!",
+        "nameFR": "Pilea",
+        "descriptionFR": "Des feuilles rondes et brillantes luisent comme de petits miroirs. Regarde-toi : la concentration te va bien !",
         "phase": {
             "hasDead": true,
             "hasChristmas": false,
